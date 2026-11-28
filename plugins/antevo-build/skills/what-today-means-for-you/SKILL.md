@@ -1,6 +1,11 @@
 ---
 name: what-today-means-for-you
 description: Turn today into a person's own terms with the Antevo Wealth connector, each risk in their currency, their loan if rates move, income against interest, a bad year, what is due, what is missing. Use when someone asks "what does today mean for me", "what do today's risks mean for my money", "what if rates go up on my loan", "can my income cover my loan", "what would a bad year do to me", "what is due", or "what am I missing".
+compatibility: >-
+  Uses one of the connectors this plugin adds. Wealth asks for an Antevo sign-in
+  on first use and reads the person's own household. The loan questions need
+  a loan recorded with its rate and its limit. If a tool is refused, name it,
+  skip it and mark its line "not checked".
 ---
 
 # What today means for you, built on Antevo
