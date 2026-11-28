@@ -371,6 +371,33 @@ A made-up bank, Bank Halvern, and its made-up figures. The family is Antevo's ex
 
 The workspace: `template/index.html?w=a-banks-monday.json`.
 
+## Your Own Wealth Terminal · skill `your-wealth-terminal`
+
+One screen about your own money, built from the positions file your bank already gives you. One prompt, one tool. Antevo never sees a bank login.
+The page: https://antevo.ch/mcp/build/your-wealth-terminal/
+
+| | What happens | Tool |
+|---|---|---|
+| **1. Bring the positions in** | The person hands over a spreadsheet or statement from their e-banking. Each line is shown, then recorded after a yes. | Wealth |
+| **2. What you own and owe** | Everything held, any loan, the split between shares and bonds, the banks and the countries. | Wealth |
+| **3. The sum behind a figure** | Quantity, price with its date, exchange rate. | Wealth |
+| **4. What moved** | The one-day move on each holding that has one, worked out from the prices and marked as such. | Wealth |
+| **5. Risks, the loan, the dates** | Today's risks as what-ifs in the person's currency, a loan against its agreed limit, the dates ahead. | Wealth |
+| **6. More panels** | The person asks for a panel; the tool is asked again. | you ask |
+
+### A real run, 28 November 2026
+
+Antevo's example household at three made-up banks, with a made-up loan. Prices of 27 November.
+
+- **What it owns and owes:** CHF 36.21m held, a loan of CHF 4.5m, CHF 31.71m after the loan.
+- **The sum behind a figure:** 8,063 shares at USD 358.54, at 0.8357 francs to the dollar: CHF 2.42m.
+- **What moved on Friday:** about CHF 236,000 up on the six of twelve holdings that carry a one-day move.
+- **Today's risks:** five on the list, four with a figure; shares falling a fifth would take CHF 7.56m off.
+- **The loan:** 45% of the pledged holdings against a limit of 55%; nine of thirty-five what-ifs go past the limit.
+- **Not recorded:** money paid in and taken out, purchase prices, property.
+
+The workspace: `template/index.html?w=your-wealth-terminal.json`.
+
 ## Portfolio Concentration · skill `portfolio-concentration`
 
 Every account read as one book. One prompt, three engines; Wealth needs your Antevo account.
@@ -481,7 +508,7 @@ cd template && python3 -m http.server 8000   # then open http://localhost:8000
 The file's blocks are all optional, so the same page renders other builds too: `tries` (options
 checked one by one), `steps` (next actions with links), `sections` (a finding, its `so_what`, its
 evidence and source), `links`, `roadmap` and `watch`. `index.html?w=due-diligence.json`,
-`index.html?w=supply-chain.json`, `index.html?w=m-and-a.json`, `index.html?w=real-estate.json`, `index.html?w=family-office.json`, `index.html?w=market-entry.json`, `index.html?w=fintech-launch.json`, `index.html?w=strategic-planner.json`, `index.html?w=invoice-check.json`, `index.html?w=banks-on-one-page.json`, `index.html?w=inside-your-funds.json`, `index.html?w=risks-in-francs.json`, `index.html?w=a-banks-monday.json`, `index.html?w=portfolio-concentration.json`, `index.html?w=strategy-desk.json`, `index.html?w=franc-rose.json`, `index.html?w=competitor-watch.json`, `index.html?w=research-desk.json` and `index.html?w=intelligence-terminal.json` render the other runs. See [template/README.md](template/README.md).
+`index.html?w=supply-chain.json`, `index.html?w=m-and-a.json`, `index.html?w=real-estate.json`, `index.html?w=family-office.json`, `index.html?w=market-entry.json`, `index.html?w=fintech-launch.json`, `index.html?w=strategic-planner.json`, `index.html?w=invoice-check.json`, `index.html?w=banks-on-one-page.json`, `index.html?w=inside-your-funds.json`, `index.html?w=risks-in-francs.json`, `index.html?w=a-banks-monday.json`, `index.html?w=your-wealth-terminal.json`, `index.html?w=portfolio-concentration.json`, `index.html?w=strategy-desk.json`, `index.html?w=franc-rose.json`, `index.html?w=competitor-watch.json`, `index.html?w=research-desk.json` and `index.html?w=intelligence-terminal.json` render the other runs. See [template/README.md](template/README.md).
 
 ## The eight engines
 
