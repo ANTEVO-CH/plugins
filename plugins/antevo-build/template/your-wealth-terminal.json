@@ -92,8 +92,8 @@
     "label": "Make it yours",
     "items": [
       {
-        "do": "Bring your positions",
-        "why": "Download them from your bank as a spreadsheet and hand the file to your assistant. It records each line after you approve. Antevo never sees your bank login.",
+        "do": "Bring your holdings in",
+        "why": "Connect a broker or a crypto exchange in Antevo Wealth, read-only. Or download your positions from your bank and hand the file to your assistant, which records each line after you approve. Antevo never sees your bank login.",
         "links": [
           {
             "label": "Antevo Wealth",

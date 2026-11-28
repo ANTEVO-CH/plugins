@@ -22,9 +22,19 @@ Ask, in one short message, only for what is missing:
 Antevo Wealth (`https://api.antevo.ch/mcp/wealth/mcp`), with a sign-in: the person's own
 household. Never ask for a bank login or a password, and never sign in to a bank for them.
 
-## Bring the positions in
+## Bring the holdings in
 
-If the person hands you a positions file from their bank (a spreadsheet, a CSV or a statement):
+First look at what is already there: `list_accounts` and `get_portfolio_positions`. Then, for
+what is missing, offer the three ways and let the person choose:
+
+- **Connect it.** Broker accounts connect through SnapTrade, and crypto wallets and exchanges
+  connect read-only, in Antevo Wealth under Accounts, then Connections
+  (https://wealth.antevo.ch). The person does this themselves; a connected account keeps
+  itself up to date. You cannot connect an account for them.
+- **Hand over a file.** A positions spreadsheet, a CSV or a statement from their e-banking.
+- **Tell you.** They say what they hold.
+
+For a file or a list:
 
 1. Read it and list what you found: name, ISIN or ticker, quantity, currency, and the bank.
    Say which lines you could not read. Never guess a quantity or an ISIN.
@@ -34,9 +44,10 @@ If the person hands you a positions file from their bank (a spreadsheet, a CSV o
 3. Check the total Antevo gives (`get_net_worth`, `scope="aum"`) against the total on the
    bank's file. If they differ by more than a rounding, show both and say which lines differ:
    the price date or a line Antevo could not value is the usual reason.
+4. Do not record by hand an account that is already connected: it would be counted twice.
 
-If the household holds nothing and there is no file, say how to get one (the positions or
-statement download in their e-banking) and stop there. If a
+If the household holds nothing and the person has brought nothing, name the three ways and
+stop there. If a
 tool is refused because the plan does not include it, say which one and mark that panel "not
 checked". Never fill a gap from memory.
 

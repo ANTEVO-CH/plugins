@@ -373,12 +373,12 @@ The workspace: `template/index.html?w=a-banks-monday.json`.
 
 ## Your Own Wealth Terminal · skill `your-wealth-terminal`
 
-One screen about your own money, built from the positions file your bank already gives you. One prompt, one tool. Antevo never sees a bank login.
+One screen about your own money, built from a connected broker or exchange, or from the positions file your bank already gives you. One prompt, one tool. Antevo never sees a bank login.
 The page: https://antevo.ch/mcp/build/your-wealth-terminal/
 
 | | What happens | Tool |
 |---|---|---|
-| **1. Bring the positions in** | The person hands over a spreadsheet or statement from their e-banking. Each line is shown, then recorded after a yes. | Wealth |
+| **1. Bring the holdings in** | Three ways: a broker (SnapTrade) or crypto connection in Antevo Wealth, read-only; a spreadsheet or statement handed over, each line recorded after a yes; or told. | Wealth |
 | **2. What you own and owe** | Everything held, any loan, the split between shares and bonds, the banks and the countries. | Wealth |
 | **3. The sum behind a figure** | Quantity, price with its date, exchange rate. | Wealth |
 | **4. What moved** | The one-day move on each holding that has one, worked out from the prices and marked as such. | Wealth |
