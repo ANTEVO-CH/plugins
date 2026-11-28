@@ -398,6 +398,33 @@ Antevo's example household at three made-up banks, with a made-up loan. Prices o
 
 The workspace: `template/index.html?w=your-wealth-terminal.json`.
 
+## What Today Means For You · skill `what-today-means-for-you`
+
+The news is about the world; this is about you. One prompt, one tool, no share prices.
+The page: https://antevo.ch/mcp/build/what-today-means-for-you/
+
+| | What happens | Tool |
+|---|---|---|
+| **1. Today's risks, in your currency** | Each risk on the morning list with the what-if that stands for it and what it would cost. | Wealth |
+| **2. What the loan costs** | The amount owed times today's rate, shown as a sum. | Wealth |
+| **3. If rates moved** | The amount owed times the move the person names. A sum, never a view on rates. | you work it out |
+| **4. Income against interest** | The past twelve months of dividends and interest, set against the year's interest. | Wealth |
+| **5. The loan against its limit** | Today and in each what-if; never what the bank will do. | Wealth |
+| **6. A bad year, what is due, what is missing** | Past crises replayed, the dates ahead, and every empty line said plainly. | Wealth |
+
+### A real run, 28 November 2026
+
+Antevo's example household, with a made-up bank and a made-up loan. Prices of 27 November.
+
+- **Today's risks:** five on the list, four with a figure, from CHF 1.85m to CHF 7.56m. What-ifs, not forecasts.
+- **The loan's cost:** CHF 4.5m at 1.06% is CHF 47,700 a year. One point more is CHF 45,000.
+- **Income against interest:** CHF 434,000 over twelve months, about nine times the interest.
+- **The loan against its limit:** 45% against 55% today; 61% if shares fell a fifth.
+- **A bad year:** a replay of 2000 to 2002 takes CHF 14.84m off four of the five portfolios in the answer.
+- **Not recorded:** goals, property, money paid in and taken out.
+
+The workspace: `template/index.html?w=what-today-means-for-you.json`.
+
 ## Portfolio Concentration · skill `portfolio-concentration`
 
 Every account read as one book. One prompt, three engines; Wealth needs your Antevo account.
@@ -508,7 +535,7 @@ cd template && python3 -m http.server 8000   # then open http://localhost:8000
 The file's blocks are all optional, so the same page renders other builds too: `tries` (options
 checked one by one), `steps` (next actions with links), `sections` (a finding, its `so_what`, its
 evidence and source), `links`, `roadmap` and `watch`. `index.html?w=due-diligence.json`,
-`index.html?w=supply-chain.json`, `index.html?w=m-and-a.json`, `index.html?w=real-estate.json`, `index.html?w=family-office.json`, `index.html?w=market-entry.json`, `index.html?w=fintech-launch.json`, `index.html?w=strategic-planner.json`, `index.html?w=invoice-check.json`, `index.html?w=banks-on-one-page.json`, `index.html?w=inside-your-funds.json`, `index.html?w=risks-in-francs.json`, `index.html?w=a-banks-monday.json`, `index.html?w=your-wealth-terminal.json`, `index.html?w=portfolio-concentration.json`, `index.html?w=strategy-desk.json`, `index.html?w=franc-rose.json`, `index.html?w=competitor-watch.json`, `index.html?w=research-desk.json` and `index.html?w=intelligence-terminal.json` render the other runs. See [template/README.md](template/README.md).
+`index.html?w=supply-chain.json`, `index.html?w=m-and-a.json`, `index.html?w=real-estate.json`, `index.html?w=family-office.json`, `index.html?w=market-entry.json`, `index.html?w=fintech-launch.json`, `index.html?w=strategic-planner.json`, `index.html?w=invoice-check.json`, `index.html?w=banks-on-one-page.json`, `index.html?w=inside-your-funds.json`, `index.html?w=risks-in-francs.json`, `index.html?w=a-banks-monday.json`, `index.html?w=your-wealth-terminal.json`, `index.html?w=what-today-means-for-you.json`, `index.html?w=portfolio-concentration.json`, `index.html?w=strategy-desk.json`, `index.html?w=franc-rose.json`, `index.html?w=competitor-watch.json`, `index.html?w=research-desk.json` and `index.html?w=intelligence-terminal.json` render the other runs. See [template/README.md](template/README.md).
 
 ## The eight engines
 
