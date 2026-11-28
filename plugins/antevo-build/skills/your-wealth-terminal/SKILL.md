@@ -1,6 +1,12 @@
 ---
 name: your-wealth-terminal
 description: Build a person's own wealth terminal, one screen about their own money, with the Antevo Wealth connector. Use when someone asks "build me a dashboard of my wealth", "my own terminal", "one screen for everything I own", "a morning screen for my portfolio", "show me my money like a professional screen", or "what moved in my portfolio today".
+compatibility: >-
+  Uses one of the connectors this plugin adds. Wealth asks for an Antevo sign-in
+  on first use and reads the person's own household. Recording a positions file
+  needs a plan that lets the assistant add holdings; connecting a broker or an
+  exchange is done by the person in Antevo Wealth. If a tool is refused, name
+  it, skip it and mark its panel "not checked".
 ---
 
 # Your own wealth terminal, built on Antevo
