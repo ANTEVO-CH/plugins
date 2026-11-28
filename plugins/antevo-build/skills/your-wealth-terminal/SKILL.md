@@ -122,5 +122,8 @@ Links from this table only:
 - Plain words. Amounts in the household's own currency, with the date of the prices.
 - The screen covers only what has been recorded. Say so every time.
 - Describe companies if the person asks for a screen to share; name them if it is only for them.
+- A screen to share or publish carries the person's own amounts and shares of the total, never
+  the price of a share or a fund, its one-day move, or a table of prices. Market prices are for
+  the person's own screen only.
 - Never advice: nothing about what to buy, sell, move or how much is too much. That is for the
   person and their adviser.

@@ -37,8 +37,9 @@
         "level": "green",
         "evidence": [
           "The largest line: 8,063 shares of a US phone and device maker",
-          "Price on 27 November: USD 358.54, so USD 2.89m",
-          "At 0.8357 francs to the dollar: CHF 2.42m"
+          "Priced at the close of 27 November, in dollars",
+          "Turned into francs at that day’s rate: CHF 2.42m",
+          "On your own screen the price and the rate are shown; they are left off this public example"
         ]
       },
       {
@@ -47,10 +48,10 @@
         "level": "amber",
         "evidence": [
           "Six of twelve holdings carry a one-day move: CHF 21.2m, 58% of everything held",
-          "An electric car maker +5.2%: about CHF 113,000",
-          "A US bank +2.0%: about CHF 49,000. A phone and device maker +0.8%: about CHF 43,000",
-          "A Swiss food company −0.4%: about CHF 15,000 down",
-          "The dollar rose 0.1% against the franc: about CHF 39,000 on what is priced in dollars",
+          "An electric car maker: about CHF 113,000 up",
+          "A US bank: about CHF 49,000 up. A phone and device maker: about CHF 43,000 up",
+          "A Swiss food company: about CHF 15,000 down",
+          "The dollar rose a little against the franc: about CHF 39,000 on what is priced in dollars",
           "The other six holdings: no one-day move in the answer"
         ]
       },

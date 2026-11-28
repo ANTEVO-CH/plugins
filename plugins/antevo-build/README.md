@@ -390,7 +390,7 @@ The page: https://antevo.ch/mcp/build/your-wealth-terminal/
 Antevo's example household at three made-up banks, with a made-up loan. Prices of 27 November.
 
 - **What it owns and owes:** CHF 36.21m held, a loan of CHF 4.5m, CHF 31.71m after the loan.
-- **The sum behind a figure:** 8,063 shares at USD 358.54, at 0.8357 francs to the dollar: CHF 2.42m.
+- **The sum behind a figure:** 8,063 shares at Friday's close, turned from dollars into francs: CHF 2.42m. Share prices are left off the public example.
 - **What moved on Friday:** about CHF 236,000 up on the six of twelve holdings that carry a one-day move.
 - **Today's risks:** five on the list, four with a figure; shares falling a fifth would take CHF 7.56m off.
 - **The loan:** 45% of the pledged holdings against a limit of 55%; nine of thirty-five what-ifs go past the limit.
