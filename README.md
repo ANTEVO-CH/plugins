@@ -1,20 +1,71 @@
-![Antevo: a question field cycling through questions your assistant can now answer, beside a lens where signals from the world travel inward to you](assets/cover.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-plugins-dark.png">
+  <img alt="Antevo for Claude: eight plugins, 51 skills. You ask: check Telvaro AG before we sign. Antevo answers: on the record, not found on the sanctions lists read, and two things worth a look before signing." src="assets/cover-plugins-light.png" width="100%">
+</picture>
 
-# Antevo: plugins and MCP connections for Claude and any MCP client
+# Antevo for Claude: plugins, skills and builds
 
-**Antevo brings the world around your wealth into the assistant you already use.** Seven connections — the Executive Brief, the weekly Tremor index, Strategy Radar's daily business board for companies, Antevo's research desks, trademark registers, your own household and your firm's client book — and 38 skills that know how to read them: dated, attributed, and honest about what they cannot see. Install once in Claude, or point any MCP client at an address.
+**Eight plugins and 51 skills that bring Antevo into the assistant you already use.** Each plugin wires one Antevo connection (the Executive Brief, the weekly Tremor index, Strategy Radar's daily business board, Antevo's research desks, the trademark registers, your own household or your firm's client book) together with the skills that know how to read it. `antevo-build` adds thirteen builds on top, from Startup Launch Intelligence and Company Due Diligence to Portfolio Concentration, Strategy Desk and your own Intelligence Terminal. Every answer is dated, attributed, and honest about what it cannot see.
 
 [![validate](https://github.com/ANTEVO-CH/plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/ANTEVO-CH/plugins/actions/workflows/validate.yml)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-ch.antevo-252c28?labelColor=9b7936)](https://registry.modelcontextprotocol.io/v0/servers?search=ch.antevo)
-[![Claude plugins](https://img.shields.io/badge/Claude-6%20plugins%20%C2%B7%2035%20skills-252c28?labelColor=9b7936)](#skills)
+[![Claude plugins](https://img.shields.io/badge/Claude-8%20plugins%20%C2%B7%2051%20skills-252c28?labelColor=9b7936)](#skills)
 [![npm](https://img.shields.io/npm/v/@antevo/cli?label=%40antevo%2Fcli&color=252c28&labelColor=9b7936)](https://www.npmjs.com/package/@antevo/cli)
 [![Hosted in Switzerland](https://img.shields.io/badge/hosted-Switzerland-252c28?labelColor=9b7936)](https://antevo.ch)
+
+```text
+/plugin marketplace add ANTEVO-CH/plugins
+/plugin install antevo-executive@antevo
+```
 
 ### Why Antevo
 
 - **A named desk, not a web search.** Answers come from Antevo's published Executive Brief and its dated archive, from the trademark registers themselves, and — when you sign in — from your own record. The assistant says where a read came from and when.
-- **Public where it can be, permissioned where it matters.** Executive, Tremor Watch, Strategy Radar and trademark screening need no account and reach no personal data. Wealth, Mandates and Trademark's watchlist and investigations sign in over OAuth 2.1; your account's own permissions apply.
+- **Public where it can be, permissioned where it matters.** Executive, Tremor Watch, Strategy Radar and trademark screening need no account and reach no personal data. Wealth, Mandates, Research and Trademark's watchlist and investigations sign in over OAuth 2.1; your account's own permissions apply.
 - **Intelligence, not advice.** The skills hold the line: no invented probabilities, no "clear to use", no buy or sell dressed up as a signal.
+
+## The engines
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/engines-dark.png">
+  <img alt="Nine Antevo engines, five without an account: The 07:00 Brief, Executive Brief, Tremor Watch, Strategy Radar and Trademark screening are free; Companies and Research need any Antevo account; Wealth needs your account; Mandates is by arrangement. Each is a remote MCP server with its address." src="assets/engines-light.png" width="100%">
+</picture>
+
+The plugins connect seven of them directly; `antevo-build` connects eight at once: six of them, plus Antevo Guard for checking a payee (`https://api.antevo.ch/mcp/guard/mcp`) and Wealth for your own household. Every address also works on its own in any MCP client: [The connections](#the-connections).
+
+## Build on it
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/builds-dark.png">
+  <img alt="Thirteen builds, one prompt each: Startup launch, Due diligence, Supply chain, M&A intelligence, Real estate, Family office, Market entry, Portfolio concentration, Strategy desk, The franc rose, Competitor watch, Your own research desk and Intelligence terminal, each with one finding from its real run of 25 November 2026, and a last line for your own build." src="assets/builds-light.png" width="100%">
+</picture>
+
+**We build the intelligence. You build what's next.** `antevo-build` connects eight engines in one install and adds builds on top of them. Each build is a recipe, an example from a real run and a skill:
+
+- **Startup Launch Intelligence** (`startup-launch`): tries your names until one is clear, lists the steps to register it with the official links, and plans the first 90 days. [antevo.ch/mcp/build/startup-launch](https://antevo.ch/mcp/build/startup-launch/)
+- **Fintech Launch** (`fintech-launch`): plans a Swiss fintech from the name to Germany: the licence route read on FINMA's own pages, rates and the funding window, the strategy in one paragraph, four stages with a gate for each, risks with their triggers and what to measure. [antevo.ch/mcp/build/fintech-launch](https://antevo.ch/mcp/build/fintech-launch/)
+- **Strategic Planner** (`strategic-planner`): writes a company's year on every engine: the risk radar and how it moved over sixty days, three scenarios with signposts, Tremor's history and breaks, the business board, supply chains and the calendar; then four stages with gates, a risk register, an early-warning dashboard and the decisions to keep open. Page: [antevo.ch/mcp/build/strategic-planner](https://antevo.ch/mcp/build/strategic-planner/).
+- **Invoice Check** (`invoice-check`): checks an invoice with new bank details against the public record before you pay: the company on the register, the email address it came from (a lookalike or not), the country of the bank account, the sanctions lists and recent register changes. It says what does not match and what was not checked, never whether to pay, and it never takes an account number. Page: [antevo.ch/mcp/build/invoice-check](https://antevo.ch/mcp/build/invoice-check/).
+- **All Your Banks On One Page** (`banks-on-one-page`): adds up what you hold at every bank on one page: the total, shares against bonds, and each company that sits in more than one place. Describes; never says what to buy or sell.
+- **What Is Inside Your Funds** (`inside-your-funds`): opens the funds you hold and counts again, by industry and by country, beside the way your statements show it. Describes; never says what to buy or sell.
+- **Today's Risks, In Francs** (`risks-in-francs`): puts a figure next to each risk on the morning list: the what-if that stands for it and what it would cost your household, in total and for each portfolio. Describes; never says what to buy or sell.
+- **A Bank's Monday** (`a-banks-monday`): prepares a bank's or wealth manager's week: today's risks, what each what-if would do to the firm's own income (its figures kept apart and marked as its own), to a client household and to the loans against its portfolios, and which business clients the day's developments touch, ending in notes for each client meeting. Never says a margin call will happen. Page: [antevo.ch/mcp/build/a-banks-monday](https://antevo.ch/mcp/build/a-banks-monday/).
+- **Your Own Wealth Terminal** (`your-wealth-terminal`): reads what a person holds, from a connected broker or crypto exchange or from a positions file they hand over (recorded after they approve), and builds one screen: what they own and owe, where it sits, the sum behind each figure, what moved, today's risks in their currency, any loan against its limit and the dates ahead. Antevo never sees a bank login. Page: [antevo.ch/mcp/build/your-wealth-terminal](https://antevo.ch/mcp/build/your-wealth-terminal/).
+- **What Today Means For You** (`what-today-means-for-you`): turns today into a person's own terms: each risk on the morning list in their currency, what their loan costs a year and what a rate move they name would add, income against that interest, the loan against its limit in each what-if, a bad year, what is due, and what is missing from the record. No share prices. Page: [antevo.ch/mcp/build/what-today-means-for-you](https://antevo.ch/mcp/build/what-today-means-for-you/).
+- **Company Due Diligence** (`due-diligence`): checks a company before you sign or pay. [antevo.ch/mcp/build/due-diligence](https://antevo.ch/mcp/build/due-diligence/)
+- **Supply Chain Watch** (`supply-chain`): checks a supply route leg by leg before the next order. [antevo.ch/mcp/build/supply-chain](https://antevo.ch/mcp/build/supply-chain/)
+- **M&A Intelligence** (`m-and-a`): maps a niche and reads a shortlist before any approach. [antevo.ch/mcp/build/m-and-a](https://antevo.ch/mcp/build/m-and-a/)
+- **Real Estate Acquisition** (`real-estate`): reads a property purchase before you sign: the seller, the deposit, the market and the mortgage. [antevo.ch/mcp/build/real-estate](https://antevo.ch/mcp/build/real-estate/)
+- **Family Office** (`family-office`): reads the week against what a family owns and relies on, and lists what to bring to the family meeting. [antevo.ch/mcp/build/family-office](https://antevo.ch/mcp/build/family-office/)
+- **Market Entry** (`market-entry`): reads a new country before you open there: whether your name is free, demand, the trade and export rules and the currency, with the steps before the office opens. [antevo.ch/mcp/build/market-entry](https://antevo.ch/mcp/build/market-entry/)
+- **Portfolio Concentration** (`portfolio-concentration`): reads every account as one book: how much sits behind one company, one industry, one country and one currency, and what the accounts did in past crashes. [antevo.ch/mcp/build/portfolio-concentration](https://antevo.ch/mcp/build/portfolio-concentration/)
+- **Strategy Desk** (`strategy-desk`): matches today's developments to a company's objectives, with the possible responses and the event that would make each one right. [antevo.ch/mcp/build/strategy-desk](https://antevo.ch/mcp/build/strategy-desk/)
+- **The Franc Rose** (`franc-rose`): reads what a currency move did to your money: the book by currency, account by account, this week and this year, and the dates that move it. [antevo.ch/mcp/build/franc-rose](https://antevo.ch/mcp/build/franc-rose/)
+- **Competitor Watch** (`competitor-watch`): reads your rivals on the public record: register changes, trademark filings by country and class, and where they meet today's developments. [antevo.ch/mcp/build/competitor-watch](https://antevo.ch/mcp/build/competitor-watch/)
+- **Your Own Research Desk** (`research-desk`): answers one question as a research desk: splits it into parts that can be checked, asks the desks that fit, and writes one note with every fact dated. [antevo.ch/mcp/build/research-desk](https://antevo.ch/mcp/build/research-desk/)
+- **Intelligence Terminal** (`intelligence-terminal`): builds your own morning terminal on the four free engines: a stdlib Python script that calls them over MCP and writes one page, no account and no model in between. [antevo.ch/mcp/build/intelligence-terminal](https://antevo.ch/mcp/build/intelligence-terminal/)
+
+[How the builds work →](plugins/antevo-build/)
 
 ## Who this is for
 
@@ -24,10 +75,10 @@
 - **Leadership teams and strategy owners.** *"What changed today for our strategy?"* — the day's risks and opportunities for companies, matched to your markets, inputs, routes and objectives in your own assistant, with possible responses and their reasons. Your answers never reach Antevo.
 - **Anyone who follows markets and the world.** The daily editorial read, the risk radar and a century of macro history — no account.
 
-![How a question travels: your assistant speaks MCP to four Antevo connections, which draw on the Antevo desk and return an answer with the record behind it](assets/connections.svg)
-
 ## Table of Contents
 
+- [The engines](#the-engines)
+- [Build on it](#build-on-it)
 - [Installation](#installation)
 - [Quick Start](#quick-start)
 - [The connections](#the-connections)
@@ -60,6 +111,7 @@ Add the marketplace once, then install what you need:
 /plugin install antevo-strategy-radar@antevo # public — your answers stay with Claude
 /plugin install antevo-trademark@antevo    # screening public; your watchlist needs a sign-in
 /plugin install antevo-research@antevo     # research desks — any Antevo account, OAuth on first use
+/plugin install antevo-build@antevo        # thirteen builds on eight engines — five public, three sign in
 /plugin install antevo-wealth@antevo       # your household — OAuth on first use
 /plugin install antevo-mandates@antevo     # your firm — by arrangement, OAuth on first use
 ```
@@ -92,7 +144,7 @@ What happened in markets today, and what does the desk make of it?
 What could go wrong from here — and what would settle it?
 Are markets under strain this week, and how does it compare with 2008?
 Set up Strategy Radar for my company — what changed today for our strategy?
-Has anyone filed anything close to "Novara"?
+Has anyone filed anything close to "Morvane"?
 How long do I have to oppose an EU trademark, and from when?
 ```
 
@@ -124,7 +176,10 @@ All seven are listed in the official [MCP Registry](https://registry.modelcontex
 
 ## Skills
 
-![Antevo plugins and skills: Executive 9, Wealth 12, Trademark 4, Mandates 3, around the Antevo marketplace](assets/skills.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/plugins-dark.png">
+  <img alt="Eight plugins, 51 skills: Executive 9, Tremor Watch 3, Strategy Radar 3, Trademark 4, Research 3, Builds 13, Wealth 13, Mandates 3." src="assets/plugins-light.png" width="100%">
+</picture>
 
 | Skill | What it does |
 |:--|:--|
@@ -150,6 +205,29 @@ All seven are listed in the official [MCP Registry](https://registry.modelcontex
 | `/antevo-research:ask-a-desk` | One question to the desk that covers it, with the answer's dates and how recent its reading is |
 | `/antevo-research:joined-up-view` | A question across two or three desks, or the strategy desk, side by side: where they agree and where they differ |
 | `/antevo-research:company-read` | A listed company across the equities, results and, on request, technical desks — never a rating or advice |
+| **antevo-build** | *five engines public; Companies, Research and Wealth sign in* |
+| `/antevo-build:startup-launch` | Tries your names until one is clear, the steps to register it with official links, then the market, costs, competition and funding risk — each with a "so what" — and a 90-day plan |
+| `/antevo-build:fintech-launch` | Plans a fintech end to end: the name, the field, the licence route and the rules in the next market, rates, the franc and the funding window, then a twelve-month plan in stages with gates, risks with their triggers, what to measure and the first four weeks with official links |
+| `/antevo-build:strategic-planner` | Writes a company's plan for the year: three scenarios with signposts, a risk register from the radar's last sixty days, how unsettled markets are, supply chains, the year in stages with gates, an early-warning dashboard and the decisions to keep open |
+| `/antevo-build:invoice-check` | Checks an invoice or a change of bank details before you pay: the company, the email address it came from, the account's country and the record lately, with what does not match and what to confirm yourself |
+| `/antevo-build:banks-on-one-page` | Puts every bank on one page: what each holds, the total, shares against bonds, and each company held in more than one place, added up |
+| `/antevo-build:inside-your-funds` | Opens your funds and counts again: each industry and country as your statements show it and with the funds opened, and which funds were opened |
+| `/antevo-build:risks-in-francs` | Puts each risk on today's list in your own currency: the what-if that stands for it and its cost, in total and for each portfolio. What-ifs, not forecasts |
+| `/antevo-build:a-banks-monday` | Prepares a bank's week: today's risks, what each what-if does to the firm's income, a client's portfolios and the loans against them (against the agreed limit), which business clients are touched, and notes for each client meeting. What-ifs, not forecasts |
+| `/antevo-build:your-wealth-terminal` | Builds a person's own wealth screen from a bank positions file: what they own and owe, the sum behind each figure, what moved, today's risks in their currency, a loan against its limit, the dates ahead. Describes, never advises |
+| `/antevo-build:what-today-means-for-you` | Answers what today means for the person, not the market: each risk in their currency, a loan if rates move (a plain sum), income against interest, a bad year, what is due, what is missing. Describes, never advises |
+| `/antevo-build:due-diligence` | Checks a company before you sign or pay: the register, the sanctions lists, its website and email, what changed lately and which group company signs, then what to settle with the official links and what each finding means |
+| `/antevo-build:supply-chain` | Checks a supply route leg by leg before the next order: the supplier, export rules at the origin, the sea route, the last mile, fuel and freight, then what to settle with the official links and what each finding means |
+| `/antevo-build:m-and-a` | Maps the companies registered in a niche, reads a shortlist one by one (register, notices, brands), lists what to check before a first approach with the official links, and reads the deal climate — financing, currency, demand, market strain |
+| `/antevo-build:real-estate` | Reads a property purchase before you sign: the seller in the register, where the deposit goes, the market, the mortgage and the lending rules, the price against history, and what to do before signing with the official links |
+| `/antevo-build:family-office` | Reads the week against what a family owns and relies on: each holding against what changed, the risks rising, the scenarios ahead, the firms it relies on in the register, and what to bring to the family meeting with the links |
+| `/antevo-build:market-entry` | Reads a new country before you open there: the name screened in its trademark registers, company register and domain, demand, the trade and export rules that touch the product, the currency, and the steps before the office opens with the official links |
+| `/antevo-build:portfolio-concentration` | Reads all your accounts as one book: the share behind one company, one industry, one country and one currency, funds looked through, a crash replay per account, and the dates that touch what you hold, never what to buy or sell |
+| `/antevo-build:strategy-desk` | Matches today's business board, brief and research desks to your company's three to five objectives: what bears on which objective, where two objectives pull against each other, and the questions for the next meeting with what would settle each |
+| `/antevo-build:franc-rose` | Reads what a currency move did to your book in your own currency: the mix by currency and account, the week's and the year's effect, why the currency moved, and the dates ahead, never a hedge recommendation |
+| `/antevo-build:competitor-watch` | Reads two to five rivals on the public record: what changed in each register, where and in which classes each files trademarks, what that may point to, and what to watch, never why a notice was filed or whether a company is for sale |
+| `/antevo-build:research-desk` | Answers one question as a research desk: splits it into parts, asks the Research desks that fit, sets Tremor Watch against the written answers, and writes one note with where the engines agree and differ and the dates that settle it |
+| `/antevo-build:intelligence-terminal` | Builds a custom terminal on the four free engines from code: the MCP handshake, the tools to call, the workspace.json format and scheduling, with a reference Python script (standard library only) in the skill |
 | **antevo-trademark** | *screening public* |
 | `/antevo-trademark:clearance-check` | What is on the registers near a name, and who holds it — never a clearance |
 | `/antevo-trademark:opposition-deadline` | How long there is to oppose in a given office, what starts the clock, and the provision |
@@ -208,7 +286,21 @@ Mandates reaches the signed-in member's own firm. It reads clients, dossiers, re
 
 **An external asset manager before a client meeting.** Asks *"prepare me for the Birch family"*. The meeting-prep skill pulls the dossier, goals against target, the review that is due and the correspondence still waiting for a reply, and offers the full generated brief only after saying it uses credits.
 
-**A founder choosing between three names.** Asks *"is any of Novara, Lumen or Meridian taken?"*. The clearance check screens each, names the registers searched, reads who holds the closest marks and how they file — and leaves the judgement on use to counsel.
+**A founder choosing between three names.** Asks *"is any of Morvane, Lumen or Meridian taken?"*. The clearance check screens each, names the registers searched, reads who holds the closest marks and how they file — and leaves the judgement on use to counsel.
+
+**A founder launching a company.** Asks *"help me launch an AI fintech in Switzerland, then Germany — my names are Morvane, Quorvia and Tirano Pay"*. Startup Launch Intelligence walks the names in order: two are taken (an identical EU mark and a Swiss company of the same name), the third is clear on the screen. It lists the steps to register it with the official links, reads the market, costs, competition and funding risk with what each means for the launch, and drafts a 90-day plan. [See the run →](plugins/antevo-build/)
+
+**A buyer about to sign with a new supplier.** Asks *"check Telvaro AG before we sign"*. Company Due Diligence runs five checks in turn — the register, the sanctions lists, the website and email, what changed lately, which group company signs — and marks each on the record or worth a look. It lists what to settle before signing with the official links (today's register extract, the UID, a call on a number you already hold for the bank details), and says what each finding means. Public records only; never a compliance screen. [See the run →](plugins/antevo-build/#company-due-diligence--skill-due-diligence)
+
+**A machine maker before the next order from Asia.** Asks *"check our route for components from Taiwan to Basel before we order"*. Supply Chain Watch walks the route leg by leg — the supplier, leaving the origin, the sea route, Rotterdam and the Rhine, fuel and freight — and marks each running, worth a look, disrupted or not checked. It lists what to settle before the order with the official links (the supplier's register, a price clause, the river gauges, the customs tariff) and says what each finding means. [See the run →](plugins/antevo-build/#supply-chain-watch--skill-supply-chain)
+
+**A buyer looking at a niche.** Asks *"who is in Swiss robotics, and read three of them before we call anyone"*. M&A Intelligence maps the companies registered under the word, reads the shortlist — register, dated notices, group, sanctions lists, who holds which brands — and lists what to check before a first approach with the official links. It ends with the deal climate: financing, the franc, German demand and market strain, each with what it means. It never says a company is for sale. [See the run →](plugins/antevo-build/#ma-intelligence--skill-m-and-a)
+
+**A buyer about to reserve an apartment.** Asks *"I am about to buy a new apartment near Zurich with a mortgage: read the deal before I sign"*. Real Estate Acquisition reads the seller in the register and on the sanctions lists, checks where the deposit goes, then sets the market, the mortgage and the lending rules, the price against history and this week's market strain beside each other, each with what it means. It lists what to do before signing, with the official links, and never says whether to buy. [See the run →](plugins/antevo-build/#real-estate-acquisition--skill-real-estate)
+
+**A family before its Monday meeting.** Asks *"we own a machine-making company, property near Zurich and a portfolio in three currencies: read this week against them"*. Family Office reads the day's brief, the risk radar and the dates ahead, matches the business board to the family company, asks the strategy desk for the scenarios, checks the bank in the register, and gives each holding a line on what moved for it. It lists what to bring to the meeting and never says what to buy, sell or hedge. [See the run →](plugins/antevo-build/#family-office--skill-family-office)
+
+**A Swiss maker about to open abroad.** Asks *"we make precision measuring instruments and want to open in Singapore to sell across Southeast Asia: read it for us"*. Market Entry screens the name in Singapore's registers and domain, asks the economy and geopolitics desks about demand, the trade agreement and export rules, reads the business board, the calendar and market strain, and lists the steps before the office opens, export control first, with the official links.
 
 ## Sample Output
 
@@ -272,6 +364,21 @@ Verbatim excerpts from the live public connections on 14 September 2026, trimmed
 
 ## What's New
 
+- **28 November 2026 — Your Own Wealth Terminal.** `antevo-build` 0.14.0: `your-wealth-terminal` takes a positions file from the person's bank, records it in Antevo Wealth after approval and builds one screen about their own money, with the sum behind every figure and what is not recorded said plainly. Page: [antevo.ch/mcp/build/your-wealth-terminal](https://antevo.ch/mcp/build/your-wealth-terminal/).
+- **28 November 2026 — What Today Means For You.** `antevo-build` 0.15.0: `what-today-means-for-you` reads the day through a person's own record: risks in their currency, a loan's yearly cost and a rate what-if as plain sums, income against interest, a bad year and what is due. No share prices anywhere. Page: [antevo.ch/mcp/build/what-today-means-for-you](https://antevo.ch/mcp/build/what-today-means-for-you/).
+- **26 November 2026 — A Bank's Monday.** `antevo-build` 0.13.0: `a-banks-monday` reads one morning from four seats at a bank: the chief executive, the bank's own plan, the client banker (a loan against its agreed limit, today and under each what-if) and a business client. Page: [antevo.ch/mcp/build/a-banks-monday](https://antevo.ch/mcp/build/a-banks-monday/).
+- **26 November 2026 — three builds on Wealth.** `antevo-build` 0.12.0: `banks-on-one-page` adds up every bank on one page, `inside-your-funds` opens your funds by industry and country, and `risks-in-francs` puts a figure next to each risk on the morning list. Pages: [banks-on-one-page](https://antevo.ch/mcp/build/banks-on-one-page/), [inside-your-funds](https://antevo.ch/mcp/build/inside-your-funds/), [risks-in-francs](https://antevo.ch/mcp/build/risks-in-francs/). `portfolio-concentration` no longer says the tool does not look inside funds.
+- **25 November 2026 — Invoice Check.** `antevo-build` 0.11.0: `invoice-check` checks an invoice with new bank details against the public record, on Guard and Companies. Page: [antevo.ch/mcp/build/invoice-check](https://antevo.ch/mcp/build/invoice-check/).
+- **25 November 2026 — Strategic Planner.** `antevo-build` 0.10.0: `strategic-planner` writes a company's year on every Antevo engine, part 2 of the Vallmer Pack story. Page: [antevo.ch/mcp/build/strategic-planner](https://antevo.ch/mcp/build/strategic-planner/).
+- **25 November 2026 — Fintech Launch.** `antevo-build` 0.9.0: `fintech-launch` plans a Swiss fintech from the name to Germany, part 2 of the Tirano Pay story; the template gains `thesis`, `plan` (stages with gates), `risks` (with triggers), `kpis` and `next` blocks. Page: [antevo.ch/mcp/build/fintech-launch](https://antevo.ch/mcp/build/fintech-launch/).
+- **25 November 2026 — Six more builds.** `antevo-build` 0.8.0: Portfolio Concentration, Strategy Desk, The Franc Rose, Competitor Watch, Your Own Research Desk and Intelligence Terminal, each with a real run of 25 November 2026; the Wealth connection joins the plugin. Pages: [antevo.ch/mcp/build](https://antevo.ch/mcp/build/).
+- **25 November 2026 — Market Entry.** `antevo-build` 0.7.0: a seventh build, `market-entry`, reads a new country before you open there and lists the steps before the office opens. Page: [antevo.ch/mcp/build/market-entry](https://antevo.ch/mcp/build/market-entry/).
+- **25 November 2026 — Family Office.** `antevo-build` 0.6.0: a sixth build, `family-office`, reads the week against what a family owns and relies on, and lists what to bring to the family meeting. Page: [antevo.ch/mcp/build/family-office](https://antevo.ch/mcp/build/family-office/).
+- **25 November 2026 — Real Estate Acquisition.** `antevo-build` 0.5.0: a fifth build, `real-estate`, reads a property purchase before you sign: the seller, the deposit, the market, the mortgage and the price against history. Page: [antevo.ch/mcp/build/real-estate](https://antevo.ch/mcp/build/real-estate/).
+- **25 November 2026 — M&A Intelligence.** `antevo-build` 0.4.0: a fourth build, `m-and-a`, maps a niche and reads a shortlist before any approach, with the deal climate. Page: [antevo.ch/mcp/build/m-and-a](https://antevo.ch/mcp/build/m-and-a/).
+- **25 November 2026 — Supply Chain Watch.** `antevo-build` 0.3.0: a third build, `supply-chain`, checks a supply route leg by leg before the next order; the template gains a `grey` level for what was not checked. Page: [antevo.ch/mcp/build/supply-chain](https://antevo.ch/mcp/build/supply-chain/).
+- **25 November 2026 — Company Due Diligence.** `antevo-build` 0.2.0: a second build, `due-diligence`, checks a company before you sign or pay; the Guard connection joins the plugin (seven engines); the template labels its cards (`tries.item`). Page: [antevo.ch/mcp/build/due-diligence](https://antevo.ch/mcp/build/due-diligence/).
+- **25 November 2026 — Build with Antevo.** `antevo-build` 0.1.0: six engines in one install and a first build on top, Startup Launch Intelligence (`startup-launch`), with a template that renders any build from one file. Page: [antevo.ch/mcp/build](https://antevo.ch/mcp/build/).
 - **22 November 2026 — Strategy Radar.** `antevo-strategy-radar` 0.1.0 (strategy-setup, strategy-today, board-read): the daily business board for companies, matched to your company in your own assistant. Public, two read-only tools.
 - **15 September 2026 — Crypto withdrawn.** The public Crypto connection and `antevo-crypto` are no longer offered.
 - **14 September 2026 — Crypto and Mandates.** `antevo-crypto` 0.1.0 (price-check, crypto-performance, technical-read) and `antevo-mandates` 0.1.0 (reviews-due, meeting-prep, succession-scan), both listed in the MCP Registry the same day.

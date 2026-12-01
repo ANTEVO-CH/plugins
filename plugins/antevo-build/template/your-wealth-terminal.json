@@ -1,0 +1,203 @@
+{
+  "template": "Built on Antevo · https://antevo.ch/mcp/build/your-wealth-terminal/",
+  "kind": "Your Wealth Terminal",
+  "title": "One family, one screen",
+  "subtitle": "What it owns, what moved, what to watch",
+  "built": "2026-11-28",
+  "note": "The family is Antevo’s example household. Its three banks and its loan are made up. Companies are described, not named. Every figure is the Antevo Wealth tool’s answer on the date shown, at the prices of 27 November 2026, or a sum worked out from those answers.",
+  "tries": {
+    "label": "The screen, panel by panel",
+    "item": "Panel",
+    "source": "Antevo Wealth, 28 Nov 2026. Amounts in francs at the prices of 27 November 2026.",
+    "items": [
+      {
+        "name": "What you own and owe",
+        "verdict": "CHF 31.71m",
+        "level": "green",
+        "evidence": [
+          "Held at three banks: CHF 36.21m",
+          "One loan: CHF 4.5m",
+          "Shares and share funds 87.3%, one bond fund 12.7%"
+        ]
+      },
+      {
+        "name": "Where it sits",
+        "verdict": "Three banks",
+        "level": "ink",
+        "evidence": [
+          "Bank Halvern: CHF 30.06m in three portfolios",
+          "Banque Sorvelle: CHF 3.99m in two funds",
+          "Tessmar Privatbank: CHF 2.16m in one fund",
+          "Looking inside four funds: 81.6% in US companies, 15.2% in Swiss ones"
+        ]
+      },
+      {
+        "name": "The sum behind a figure",
+        "verdict": "CHF 2.42m",
+        "level": "green",
+        "evidence": [
+          "The largest line: 8,063 shares of a US phone and device maker",
+          "Priced at the close of 27 November, in dollars",
+          "Turned into francs at that day’s rate: CHF 2.42m",
+          "On your own screen the price and the rate are shown; they are left off this public example"
+        ]
+      },
+      {
+        "name": "What moved on Friday",
+        "verdict": "About +CHF 236,000",
+        "level": "amber",
+        "evidence": [
+          "Six of twelve holdings carry a one-day move: CHF 21.2m, 58% of everything held",
+          "An electric car maker: about CHF 113,000 up",
+          "A US bank: about CHF 49,000 up. A phone and device maker: about CHF 43,000 up",
+          "A Swiss food company: about CHF 15,000 down",
+          "The dollar rose a little against the franc: about CHF 39,000 on what is priced in dollars",
+          "The other six holdings: no one-day move in the answer"
+        ]
+      },
+      {
+        "name": "Today’s risks, in francs",
+        "verdict": "Up to CHF 7.56m",
+        "level": "amber",
+        "evidence": [
+          "Five risks on today’s list, four with a figure",
+          "Shares falling a fifth everywhere: CHF 7.56m, 20.9% of everything held",
+          "A jump in company defaults: CHF 3.73m. A European government debt crisis: CHF 2.49m",
+          "A cyber incident: no what-if stands for it, so no figure"
+        ]
+      },
+      {
+        "name": "The loan against its limit",
+        "verdict": "45% of 55%",
+        "level": "amber",
+        "evidence": [
+          "CHF 4.5m against pledged holdings of CHF 9.91m: 45.4%",
+          "Agreed limit 55%. The pledged holdings can fall 17.4% before it",
+          "If shares fell a fifth: 61.3%, past the limit",
+          "35 what-ifs: nine past the limit, four past the level where the bank may ask for more security"
+        ]
+      },
+      {
+        "name": "Not on this screen",
+        "verdict": "Not recorded",
+        "level": "grey",
+        "evidence": [
+          "Money paid in and taken out",
+          "Purchase prices, so no gain or loss",
+          "Property: none recorded"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "label": "Make it yours",
+    "items": [
+      {
+        "do": "Bring your holdings in",
+        "why": "Connect a broker or a crypto exchange in Antevo Wealth, read-only. Or download your positions from your bank and hand the file to your assistant, which records each line after you approve. Antevo never sees your bank login.",
+        "links": [
+          {
+            "label": "Antevo Wealth",
+            "url": "https://antevo.ch/wealth/"
+          }
+        ]
+      },
+      {
+        "do": "Ask for the panel you miss",
+        "why": "What sits in dollars, one bank only, the loan first: the assistant asks the same tool and adds it.",
+        "links": []
+      },
+      {
+        "do": "Open any figure",
+        "why": "Every amount comes back as a quantity, a price with its date, and an exchange rate.",
+        "links": []
+      },
+      {
+        "do": "Open the funds",
+        "why": "Four funds hold CHF 7.4m, a fifth of everything held.",
+        "links": [
+          {
+            "label": "What is inside your funds",
+            "url": "https://antevo.ch/mcp/build/inside-your-funds/"
+          }
+        ]
+      },
+      {
+        "do": "Read each risk in francs",
+        "why": "One line per risk on today’s list, with what it would cost each portfolio.",
+        "links": [
+          {
+            "label": "Today’s risks, in francs",
+            "url": "https://antevo.ch/mcp/build/risks-in-francs/"
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "Largest holdings",
+      "verdict": "One company: 14.4%",
+      "level": "amber",
+      "so_what": "No single statement shows this. The share of one company appears only when every line is added up.",
+      "evidence": [
+        "A US phone and device maker, in three portfolios: CHF 5.22m, 14.4%",
+        "A software company: CHF 4.41m, 12.2%",
+        "A Swiss food company: CHF 4.24m, 11.7%"
+      ],
+      "source": "Antevo Wealth, 28 Nov 2026"
+    },
+    {
+      "title": "Banks and countries",
+      "verdict": "Two different questions",
+      "level": "ink",
+      "so_what": "The bank where a holding sits and the country it depends on are not the same thing. The screen answers both.",
+      "evidence": [
+        "All three banks are in Switzerland",
+        "81.6% of what is held depends on US companies, looking inside four funds"
+      ],
+      "source": "Antevo Wealth, 28 Nov 2026"
+    },
+    {
+      "title": "The loan",
+      "verdict": "Within the agreed limit",
+      "level": "green",
+      "so_what": "A loan is read against what stands behind it, today and in a bad month. What the bank may do at each level is set by the loan agreement.",
+      "evidence": [
+        "Today: 45.4% of the pledged holdings, limit 55%",
+        "Nine of 35 what-ifs go past the limit"
+      ],
+      "source": "Antevo Wealth, 28 Nov 2026"
+    },
+    {
+      "title": "The dates ahead",
+      "verdict": "127 in two weeks",
+      "level": "ink",
+      "so_what": "The calendar holds only dates that touch what is held or the currencies it is priced in.",
+      "evidence": [
+        "30 November: Swiss growth figure for the third quarter",
+        "1 December: Swiss retail sales",
+        "2 December: a dividend from a chip designer, about CHF 1,400"
+      ],
+      "source": "Antevo Wealth, 28 Nov 2026"
+    }
+  ],
+  "links": [
+    {
+      "a": "What moved",
+      "b": "What could move",
+      "text": "Friday added about CHF 236,000 on six holdings. The costliest what-if on today’s list takes CHF 7.56m off everything held. Neither is a forecast."
+    },
+    {
+      "a": "The loan",
+      "b": "The risks",
+      "text": "The same what-if that costs the most also takes the loan past its agreed limit: 61.3% against 55%."
+    }
+  ],
+  "watch": [
+    "The loan as a share of the pledged holdings, against its limit of 55%",
+    "The largest company’s share of everything held",
+    "Any panel that reads “not recorded”"
+  ],
+  "disclaimer": "From the Antevo Wealth tool’s answers on the date shown. The banks and the loan are made up. What-ifs are not forecasts. The screen describes what is held; it is not investment advice and says nothing about what to buy or sell."
+}

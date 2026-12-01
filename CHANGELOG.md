@@ -2,6 +2,129 @@
 
 All notable changes to the Antevo plugins are documented here.
 
+## 2026-11-25 — Build with Antevo 0.8.0
+
+Six new builds, each with a recipe, an example from a real run of 25 Nov 2026 and a
+skill; the Wealth connection joins the plugin (eight engines).
+
+- **`portfolio-concentration`**: every account read as one book (Wealth, Tremor
+  Watch, Executive Brief). `template/portfolio-concentration.json`: Antevo's model
+  book, holdings described, never named.
+- **`strategy-desk`**: the day's business board, brief and research desks matched
+  to a company's objectives, with possible responses and what would settle each.
+  `template/strategy-desk.json`: Vallmer Pack AG, an invented Swiss packaging maker.
+- **`franc-rose`**: what a currency move did to a book, in your own currency.
+  `template/franc-rose.json`: the model book read in francs.
+- **`competitor-watch`**: rivals read on the public record (Companies, Trademark,
+  Strategy Radar). `template/competitor-watch.json`: three rivals under invented names.
+- **`research-desk`**: one question answered as a research desk (Research, Executive
+  Brief, Tremor Watch). `template/research-desk.json`: "Is the chip sell-off spreading?"
+- **`intelligence-terminal`**: a morning page from code on the four free engines, with
+  `scripts/antevo-terminal.py` (standard library only). `template/intelligence-terminal.json`
+  is the script's own output.
+- README: 51 skills, thirteen builds.
+
+## 2026-11-25 — Build with Antevo 0.7.0
+
+- **`antevo-build`, `market-entry`**, new skill: reads a new country before a
+  company opens there. The name screened in the country's trademark registers,
+  company register and domain (Trademark), demand and the currency (Research,
+  economy desk), the trade agreement and export rules (Research, geopolitics
+  desk), what changed for companies today (Strategy Radar), the dated events
+  ahead (Executive Brief) and market strain (Tremor Watch). Export control comes
+  first among the steps; the skill never says whether a product is controlled.
+  `template/market-entry.json` is the example run of 25 Nov 2026: Alpenmess, an
+  example Swiss instrument maker, opening in Singapore.
+- README: 45 skills; builds, plugins and cover pictures redrawn.
+
+## 2026-11-25 — Build with Antevo 0.6.1
+
+- **`antevo-build`**, examples: company names in the six example workspaces,
+  templates and README are now invented stand-ins (Morvane, Quorvia, Telvaro,
+  Lanyu Electronics, Ferrant, Quintal and Talgen Robotics, Varenta Immobilien,
+  Helvoran Bank). The findings are still the real 25 November runs; register
+  numbers, LEIs, domains and links to individual notices are taken out, and
+  towns are given as cantons. Pictures redrawn.
+
+## 2026-11-25 — Build with Antevo 0.6.0
+
+- **`antevo-build`, `family-office`**, new skill: reads the week against what a
+  family owns and relies on. The day's brief, the risk radar and the dated
+  events ahead (Executive Brief); what touches the family company (Strategy
+  Radar); the scenarios for the months ahead (Research, strategy desk); market
+  strain (Tremor Watch); the firms the family relies on in the register
+  (Companies) and a payee check before anything new is paid (Guard). Each
+  holding gets a line on what moved for it, then what to bring to the family
+  meeting with the links. Never says what to buy, sell or hedge, and never
+  states a value of holdings. `template/family-office.json` is the example
+  Swiss family run of 25 Nov 2026.
+- **README:** 44 skills.
+
+## 2026-11-25 — Build with Antevo 0.5.0
+
+- **`antevo-build`, `real-estate`**, new skill: reads a property purchase before
+  signing. The seller in the register, on the sanctions lists and by its dated
+  notices (Companies); where the deposit goes (Guard); the market where the
+  buyer buys and the mortgage with the lending rules (Research, real estate and
+  mortgages desks); the price against history (Executive Brief, house prices
+  since 1970); market strain (Tremor Watch); each with a "so what", then what
+  to do before signing with the official links. Never says whether to buy.
+  `template/real-estate.json` is the Zurich apartment run of 25 Nov 2026.
+- **README:** 43 skills.
+
+## 2026-11-25 — Build with Antevo 0.4.0
+
+- **`antevo-build`, `m-and-a`**, new skill: maps the companies registered in a
+  niche (Companies), reads a shortlist one by one — register, dated notices,
+  group, sanctions lists, brands (Trademark) — lists what to check before a
+  first approach with the official links, and reads the deal climate: financing
+  and the currency (Research), market strain (Tremor Watch) and the niche's
+  market (Strategy Radar), each with a "so what". Never says a company is for
+  sale. `template/m-and-a.json` is the Swiss robotics run of 25 Nov 2026.
+- **README:** 42 skills.
+
+## 2026-11-25 — Build with Antevo 0.3.0
+
+- **`antevo-build`, `supply-chain`**, new skill: checks a supply route leg by leg
+  before the next order — the supplier (Guard), leaving the origin (risk radar and
+  business board), the route (chokepoints, hotspots, disaster alerts, the shipping
+  desk), the last mile and fuel and freight — each running, worth a look,
+  disrupted or not checked; what to settle with the official links; a "so what"
+  for tariffs and curbs, the route, fuel and the dated events ahead.
+- **Template:** `grey` level for what was not checked;
+  `template/supply-chain.json` is the Taiwan to Basel run of 25 Nov 2026.
+- **README:** 41 skills.
+
+## 2026-11-25 — Build with Antevo 0.2.0
+
+- **`antevo-build`, `due-diligence`**, new skill: checks a company before signing,
+  paying or partnering. Five checks in turn (the register and LEI, the sanctions
+  lists, the website and email domain through Guard, what changed lately, which
+  group company signs), each on the record, worth a look, mismatch or not
+  checked; what to settle before signing with the official links; a "so what"
+  for who is behind it, its brand and its market today. Public records only.
+- **Guard** joins the plugin's connectors (`https://api.antevo.ch/mcp/guard/mcp`,
+  public): seven engines.
+- **`startup-launch`:** a name is clear when every near mark is only loosely
+  alike (tier `watch`), whatever its classes; a high-tier mark in the founder's
+  classes is a "close call" for a lawyer, not a fall. The old rule called almost
+  every real name taken.
+- **Template:** `tries.item` names the cards (`Try`, `Check`); links to antevo.ch
+  show → rather than ↗. `template/due-diligence.json` is the run of 25 Nov 2026.
+
+## 2026-11-25 — Build with Antevo 0.1.0
+
+- **`antevo-build`**, new: tools built on six Antevo engines. First skill,
+  `startup-launch`: tries the candidate names in order until one is clear
+  (Trademark: marks, Swiss companies, domains), lists the steps to register it
+  with official links and a watch, reads the competition (Companies), the market
+  (Strategy Radar), costs and funding (Research), the regime (Executive) and
+  market strain (Tremor Watch) with a "so what" for each, joins the findings and
+  builds a launch workspace with a 90-day roadmap. `template/` renders any build
+  from one `workspace.json` (tries, steps, sections); the example is a real run
+  of 25 Nov 2026. Every figure dated; options to consider, never advice.
+- **README:** eight plugins, 39 skills; the badge said six and 35.
+
 ## 2026-11-23 — Research 0.1.0
 
 - **`antevo-research`**, new: Antevo's research desks

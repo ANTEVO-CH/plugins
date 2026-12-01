@@ -1,0 +1,216 @@
+{
+  "template": "Built on Antevo · https://antevo.ch/mcp/build/what-today-means-for-you/",
+  "kind": "What Today Means For You",
+  "title": "One family, one morning",
+  "subtitle": "Today’s risks, the loan, the income, what is due",
+  "built": "2026-11-28",
+  "note": "The family is Antevo’s example household. Its bank and its loan are made up. Every figure is the Antevo Wealth tool’s answer on the date shown, at the prices of 27 November 2026, or a sum worked out from those answers. What-ifs are not forecasts.",
+  "tries": {
+    "label": "The morning, question by question",
+    "item": "Question",
+    "source": "Antevo Wealth, 28 Nov 2026. Amounts in francs at the prices of 27 November 2026.",
+    "items": [
+      {
+        "name": "What would today’s risks cost me?",
+        "verdict": "CHF 1.9m to 7.6m",
+        "level": "amber",
+        "evidence": [
+          "Five risks on today’s list: three rising, two stable. Four have a what-if",
+          "Shares falling a fifth everywhere: CHF 7.56m, 20.9% of everything held",
+          "A jump in company defaults: CHF 3.73m, 10.3%",
+          "A European government debt crisis: CHF 2.49m, 6.9%",
+          "An escalation in the Middle East: CHF 1.85m, 5.1%",
+          "A cyber incident on a payment or market system: no what-if stands for it, so no figure"
+        ]
+      },
+      {
+        "name": "What does my loan cost?",
+        "verdict": "CHF 47,700 a year",
+        "level": "green",
+        "evidence": [
+          "CHF 4.5m drawn of CHF 5.0m agreed; CHF 0.5m not drawn",
+          "The rate today: 1.06%, the Swiss overnight rate plus 1.10 points. It moves with that rate",
+          "Worked out: CHF 4.5m times 1.06%",
+          "The loan runs to 26 November 2028"
+        ]
+      },
+      {
+        "name": "And if rates moved?",
+        "verdict": "+CHF 45,000 per point",
+        "level": "amber",
+        "evidence": [
+          "One point higher: CHF 45,000 more a year, CHF 92,700 in all",
+          "Half a point higher: CHF 22,500 more. Half a point lower: CHF 22,500 less",
+          "A sum for a rate you name. It says nothing about where rates will go"
+        ]
+      },
+      {
+        "name": "Does my income cover it?",
+        "verdict": "About nine times",
+        "level": "green",
+        "evidence": [
+          "Dividends and interest over the past twelve months: CHF 434,000, 1.2% of everything held",
+          "Against loan interest of CHF 47,700: about nine times",
+          "With rates one point higher: under five times",
+          "The next payment known: 2 December, about CHF 1,400"
+        ]
+      },
+      {
+        "name": "How far is the loan from its limit?",
+        "verdict": "45% of 55%",
+        "level": "amber",
+        "evidence": [
+          "CHF 4.5m against pledged holdings of CHF 9.91m: 45.4%. Agreed limit 55%",
+          "The pledged holdings can fall 17.4% before the limit, 30.1% before the level where the bank may ask for more security",
+          "In today’s what-ifs: 47.1%, 49.2%, 52.9%, and 61.3% if shares fell a fifth",
+          "In that last what-if, standing back at the limit would take CHF 463,000 repaid or CHF 841,000 more pledged: the tool’s sum, not a suggestion",
+          "35 what-ifs in all: nine past the limit, four past that level"
+        ]
+      },
+      {
+        "name": "What would a bad year do?",
+        "verdict": "Up to CHF 14.8m",
+        "level": "amber",
+        "evidence": [
+          "A replay of 2000 to 2002 on four of the five portfolios in the answer: CHF 14.84m off",
+          "The growth portfolio in that replay: CHF 6.02m, 60.8%",
+          "A replay of 2008 on the same portfolio: CHF 4.99m, 50.4%. Spring 2020: CHF 4.27m, 43.1%",
+          "Past crises replayed on today’s holdings. Not forecasts"
+        ]
+      },
+      {
+        "name": "What is due?",
+        "verdict": "127 dates in two weeks",
+        "level": "ink",
+        "evidence": [
+          "30 November: Swiss growth for the third quarter",
+          "1 December: Swiss retail sales",
+          "2 December: a dividend, about CHF 1,400",
+          "26 November 2028: the loan ends"
+        ]
+      },
+      {
+        "name": "What is missing from my record?",
+        "verdict": "Not recorded",
+        "level": "grey",
+        "evidence": [
+          "Goals: none recorded",
+          "Property: none recorded",
+          "Money paid in and taken out: not recorded, so no view of cash over the next twelve months",
+          "Whether the family could find everything: not checked in this run"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "label": "Make it yours",
+    "items": [
+      {
+        "do": "Record what you hold and what you owe",
+        "why": "Connect a broker or a crypto exchange, read-only, or hand your bank’s file to your assistant. Add each loan with its rate, its limit and what is pledged for it.",
+        "links": [
+          {
+            "label": "Antevo Wealth",
+            "url": "https://antevo.ch/wealth/"
+          }
+        ]
+      },
+      {
+        "do": "Name your own rate move",
+        "why": "One point, half a point, up or down: the sum is redone on the amount you owe.",
+        "links": []
+      },
+      {
+        "do": "Record a goal",
+        "why": "With no goal recorded, nothing on the page can be measured against a plan.",
+        "links": []
+      },
+      {
+        "do": "Write down where everything is",
+        "why": "So the family could find and reach it without you.",
+        "links": [
+          {
+            "label": "The family file",
+            "url": "https://antevo.ch/family-file/"
+          }
+        ]
+      },
+      {
+        "do": "Read each risk portfolio by portfolio",
+        "why": "One line per risk, with what it would cost each portfolio.",
+        "links": [
+          {
+            "label": "Today’s risks, in francs",
+            "url": "https://antevo.ch/mcp/build/risks-in-francs/"
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "The loan and the risks",
+      "verdict": "One what-if past the limit",
+      "level": "amber",
+      "so_what": "A risk is read twice: on everything held, and on the loan secured against part of it. What the bank may do past the limit is set by the loan agreement.",
+      "evidence": [
+        "Today: 45.4%, limit 55%",
+        "Three what-ifs stay inside: 47.1%, 49.2%, 52.9%",
+        "Shares down a fifth: 61.3%"
+      ],
+      "source": "Antevo Wealth, 28 Nov 2026"
+    },
+    {
+      "title": "Rates and the loan",
+      "verdict": "CHF 45,000 per point",
+      "level": "ink",
+      "so_what": "A loan with a moving rate has a price that changes without anything being bought or sold. The sum is simple, and worth knowing before the rate moves.",
+      "evidence": [
+        "Today: CHF 47,700 a year at 1.06%",
+        "One point higher: CHF 92,700"
+      ],
+      "source": "Antevo Wealth, 28 Nov 2026, worked out from the loan as recorded"
+    },
+    {
+      "title": "Income against interest",
+      "verdict": "Covered about nine times",
+      "level": "green",
+      "so_what": "What the holdings pay, set against what the loan costs. Past income is not a promise of future income.",
+      "evidence": [
+        "Past twelve months: CHF 434,000",
+        "Loan interest: CHF 47,700",
+        "Announced for the next twelve months so far: CHF 24,000, only payments already declared"
+      ],
+      "source": "Antevo Wealth, 28 Nov 2026"
+    },
+    {
+      "title": "A bad year",
+      "verdict": "The size, not the chance",
+      "level": "ink",
+      "so_what": "Past crises replayed on what is held today show how large a bad year could be. They say nothing about how likely one is.",
+      "evidence": [
+        "A replay of 2000 to 2002: CHF 14.84m off four portfolios",
+        "In that replay the loan would stand above the value pledged for it"
+      ],
+      "source": "Antevo Wealth, 28 Nov 2026"
+    }
+  ],
+  "links": [
+    {
+      "a": "Today’s risks",
+      "b": "The loan",
+      "text": "The what-if that costs the most on everything held is also the one that takes the loan past its agreed limit: 61.3% against 55%."
+    },
+    {
+      "a": "Rates",
+      "b": "Income",
+      "text": "One point more on the loan is CHF 45,000 a year. The holdings paid CHF 434,000 over the past twelve months."
+    }
+  ],
+  "watch": [
+    "The loan as a share of the pledged holdings, against its limit of 55%",
+    "The loan’s rate, which moves with the Swiss overnight rate",
+    "Any line that reads “not recorded”"
+  ],
+  "disclaimer": "From the Antevo Wealth tool’s answers on the date shown. The bank and the loan are made up. What-ifs are not forecasts; interest figures are sums worked out from the loan as recorded. The page describes; it is not investment, credit or tax advice."
+}
