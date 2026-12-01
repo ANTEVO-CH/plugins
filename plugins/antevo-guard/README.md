@@ -25,7 +25,7 @@ Nothing, for checking a company or a domain: those two tools are free within a d
 ## What it sends, and where
 
 - Claude sends what a check needs: a company name, its country, and where you have them its registration number, VAT number, LEI, website, the email domain the request came from, the two letters a bank account number starts with, and the bank's BIC. **Never the account number itself**: no tool accepts one, and the skills tell Claude to send only its country.
-- To answer, Antevo's server reads the company registers it covers (Switzerland, the UK, Singapore and Cyprus), the EU's VIES service for VAT numbers, GLEIF for LEIs, public domain registration records, certificate logs and DNS.
+- To answer, Antevo's server reads the company registers it covers (Switzerland, the UK and Singapore), the EU's VIES service for VAT numbers, GLEIF for LEIs, public domain registration records, certificate logs and DNS.
 - A document check sends the text of the document Claude already holds. Any account number in it is cut to its country before anything else reads it.
 - Sign-in uses OAuth with your Antevo account. Claude holds a token for that connection; you can disconnect it at any time in Claude's connector settings.
 - After sign-in, the connector can save or remove a payee, dismiss an alert and start a name watch. Each returns a preview first and changes nothing until you say yes.

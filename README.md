@@ -5,11 +5,11 @@
 
 # Antevo for Claude: plugins, skills and builds
 
-**Eight plugins and 51 skills that bring Antevo into the assistant you already use.** Each plugin wires one Antevo connection (the Executive Brief, the weekly Tremor index, Strategy Radar's daily business board, Antevo's research desks, the trademark registers, your own household or your firm's client book) together with the skills that know how to read it. `antevo-build` adds thirteen builds on top, from Startup Launch Intelligence and Company Due Diligence to Portfolio Concentration, Strategy Desk and your own Intelligence Terminal. Every answer is dated, attributed, and honest about what it cannot see.
+**Nine plugins and 64 skills that bring Antevo into the assistant you already use.** Each plugin wires one Antevo connection (the Executive Brief, the weekly Tremor index, Strategy Radar's daily business board, Antevo's research desks, the trademark registers, your own household or your firm's client book) together with the skills that know how to read it. `antevo-build` adds thirteen builds on top, from Startup Launch Intelligence and Company Due Diligence to Portfolio Concentration, Strategy Desk and your own Intelligence Terminal. Every answer is dated, attributed, and honest about what it cannot see.
 
 [![validate](https://github.com/ANTEVO-CH/plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/ANTEVO-CH/plugins/actions/workflows/validate.yml)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-ch.antevo-252c28?labelColor=9b7936)](https://registry.modelcontextprotocol.io/v0/servers?search=ch.antevo)
-[![Claude plugins](https://img.shields.io/badge/Claude-8%20plugins%20%C2%B7%2051%20skills-252c28?labelColor=9b7936)](#skills)
+[![Claude plugins](https://img.shields.io/badge/Claude-9%20plugins%20%C2%B7%2064%20skills-252c28?labelColor=9b7936)](#skills)
 [![npm](https://img.shields.io/npm/v/@antevo/cli?label=%40antevo%2Fcli&color=252c28&labelColor=9b7936)](https://www.npmjs.com/package/@antevo/cli)
 [![Hosted in Switzerland](https://img.shields.io/badge/hosted-Switzerland-252c28?labelColor=9b7936)](https://antevo.ch)
 
@@ -111,6 +111,7 @@ Add the marketplace once, then install what you need:
 /plugin install antevo-strategy-radar@antevo # public — your answers stay with Claude
 /plugin install antevo-trademark@antevo    # screening public; your watchlist needs a sign-in
 /plugin install antevo-research@antevo     # research desks — any Antevo account, OAuth on first use
+/plugin install antevo-guard@antevo        # payee check public; your payee book needs a sign-in
 /plugin install antevo-build@antevo        # thirteen builds on eight engines — five public, three sign in
 /plugin install antevo-wealth@antevo       # your household — OAuth on first use
 /plugin install antevo-mandates@antevo     # your firm — by arrangement, OAuth on first use
@@ -247,6 +248,11 @@ All seven are listed in the official [MCP Registry](https://registry.modelcontex
 | `/antevo-wealth:watchlist-review` | Your tracked instruments, what moved and why |
 | `/antevo-wealth:goals-review` | Funding progress against targets, and the gap to plan |
 | `/antevo-wealth:succession-readiness` | If something happened to you tomorrow, what's missing — the readiness band, the first three gaps, who to involve |
+| **antevo-guard** | *payee and domain checks public; the payee book, document checks and the name watch sign in* |
+| `/antevo-guard:payee-check` | One company before you pay it: register, VAT, LEI, website and email domain. What matches and what does not |
+| `/antevo-guard:document-check` | An invoice or a change-of-bank-details letter read against the record and your payee book. Uses credits, asked first |
+| `/antevo-guard:payee-book-review` | What changed on the companies you pay, and the alerts still open |
+| `/antevo-guard:impersonation-watch` | A daily watch for lookalike domains, companies and trademark filings near your own company name |
 | **antevo-mandates** | *by arrangement* |
 | `/antevo-mandates:reviews-due` | Overdue first, then the next thirty days by risk tier — and a review recorded only on your go |
 | `/antevo-mandates:meeting-prep` | One page to walk in with, from the dossier, goals, team and correspondence |
