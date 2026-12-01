@@ -2,6 +2,17 @@
 
 All notable changes to the Antevo plugins are documented here.
 
+## 2026-12-01 — Antevo Guard 0.1.0
+
+- **`antevo-guard`**, new plugin: check a company before you pay it. Two connections:
+  the public one (`check_payee`, `check_domain`, no account) and the signed-in one
+  (payee book, document checks, alerts and the name watch).
+- Four skills: `payee-check`, `document-check`, `payee-book-review`,
+  `impersonation-watch`. Each keeps the wording rules: never "safe", "verified" or
+  "cleared", never whether to pay, never an account number.
+- Registers read today: Switzerland, the UK and Singapore.
+- README: nine plugins, 64 skills.
+
 ## 2026-11-25 — Build with Antevo 0.8.0
 
 Six new builds, each with a recipe, an example from a real run of 25 Nov 2026 and a
