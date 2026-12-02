@@ -1,0 +1,72 @@
+{
+  "_about": "The words in the README pictures that the repository cannot work out for itself. Every count is computed by .github/scripts/counts.py; nothing here is a number. A plugin, a build or a connection added to the repository without an entry here still gets drawn, from its own files.",
+
+  "plugins": {
+    "antevo-executive": {"short": "Executive", "label": "Free", "tone": "green"},
+    "antevo-tremor-watch": {"short": "Tremor Watch", "label": "Free", "tone": "green"},
+    "antevo-strategy-radar": {"short": "Strategy Radar", "label": "Free", "tone": "green"},
+    "antevo-trademark": {"short": "Trademark", "label": "Free screening", "tone": "green"},
+    "antevo-research": {"short": "Research", "label": "Any Antevo account", "tone": "bronze"},
+    "antevo-build": {"short": "Builds", "label": "{build_engines} engines", "tone": "bronze"},
+    "antevo-wealth": {"short": "Wealth", "label": "Your account", "tone": "bronze"},
+    "antevo-guard": {"short": "Guard", "label": "Free checks", "tone": "green"},
+    "antevo-mandates": {"short": "Mandates", "label": "By arrangement", "tone": "bronze"}
+  },
+
+  "engines": [
+    {"name": "The 07:00 Brief", "label": "Free · no account", "public": true, "group": "free", "alt": "The 07:00 Brief",
+     "desc": "The morning read: what moved, what it means and what to watch today.", "address": "https://api.antevo.ch/mcp/0700/mcp"},
+    {"name": "Executive Brief", "label": "Free · no account", "public": true, "group": "free", "alt": "Executive Brief",
+     "desc": "The daily read on markets and the world, the risk radar and a century of macro history.", "address": "https://api.antevo.ch/mcp/executive/mcp"},
+    {"name": "Tremor Watch", "label": "Free · no account", "public": true, "group": "free", "alt": "Tremor Watch",
+     "desc": "How many of 753 market relationships stopped behaving this week, read every Saturday.", "address": "https://api.antevo.ch/mcp/tremor/mcp"},
+    {"name": "Strategy Radar", "label": "Free · no account", "public": true, "group": "free", "alt": "Strategy Radar",
+     "desc": "Today’s risks and openings for companies, matched to yours inside your own assistant.", "address": "https://api.antevo.ch/mcp/strategy/mcp"},
+    {"name": "Trademark", "label": "Free screening · sign in for more", "public": true, "group": "free", "alt": "Trademark screening",
+     "desc": "Screen a name across 50+ registers, read who holds a mark, check the opposition window.", "address": "https://trademark.antevo.ch/mcp"},
+    {"name": "Guard", "label": "Free checks · sign in for more", "public": true, "group": "free", "alt": "Guard’s payee checks",
+     "desc": "Whether a company you are about to pay matches the public record.", "address": "https://api.antevo.ch/mcp/guard/mcp",
+     "also": ["https://api.antevo.ch/mcp/guard/me/mcp"]},
+    {"name": "Companies", "label": "Any Antevo account", "public": false, "group": "account", "alt": "Companies",
+     "desc": "The public record on a Swiss company: register, dated notices, group and sanctions lists.", "address": "https://api.antevo.ch/mcp/companies/mcp"},
+    {"name": "Research", "label": "Any Antevo account · credits", "public": false, "group": "account", "alt": "Research",
+     "desc": "A written answer from one of eighteen Antevo research desks, every fact dated.", "address": "https://api.antevo.ch/mcp/research/mcp"},
+    {"name": "Wealth", "label": "Your account", "public": false, "group": "yours", "alt": "Wealth",
+     "desc": "Your household: holdings, allocation, risk, real assets and succession readiness.", "address": "https://api.antevo.ch/mcp/wealth/mcp"},
+    {"name": "Mandates", "label": "By arrangement", "public": false, "group": "arrangement", "alt": "Mandates",
+     "desc": "Your firm’s client book: reviews due, meeting preparation and succession.", "address": "https://api.antevo.ch/mcp/mandates/mcp"}
+  ],
+
+  "builds": {
+    "_about": "name and tagline as the picture shows them. finding and level come from the build's own example (its first check) unless set here.",
+    "startup-launch": {"template": "workspace", "name": "Startup launch", "tagline": "Try names until one is clear, then plan 90 days.", "finding": "Clear on this screen", "level": "green"},
+    "fintech-launch": {"name": "Fintech launch", "tagline": "A Swiss fintech, planned from the name to Germany."},
+    "strategic-planner": {"name": "Strategic planner", "tagline": "Three scenarios, sixty days of risk and a year in four gates."},
+    "invoice-check": {"name": "Invoice check", "tagline": "Checked against the public record before paying."},
+    "banks-on-one-page": {"name": "All your banks", "tagline": "What one family holds, added up."},
+    "inside-your-funds": {"name": "Inside your funds", "tagline": "What one family owns, counted twice."},
+    "risks-in-francs": {"name": "Risks in francs", "tagline": "What each would cost, as a what-if."},
+    "a-banks-monday": {"name": "A bank’s Monday", "tagline": "What today’s risks would do, as what-ifs."},
+    "your-wealth-terminal": {"name": "Your wealth terminal", "tagline": "What it owns, what moved, what to watch."},
+    "what-today-means-for-you": {"name": "What today means for you", "tagline": "Today’s risks, the loan, the income, what is due."},
+    "due-diligence": {"name": "Due diligence", "tagline": "Check a company before you sign or pay.", "finding": "Worth a look", "level": "amber"},
+    "supply-chain": {"name": "Supply chain", "tagline": "Check a route leg by leg before the next order.", "finding": "Worth a look", "level": "amber"},
+    "m-and-a": {"name": "M&A intelligence", "tagline": "Map a niche and read a shortlist before any approach.", "finding": "A busy record", "level": "amber"},
+    "real-estate": {"name": "Real estate", "tagline": "Read a property purchase before you sign.", "finding": "Tested at 5%", "level": "amber"},
+    "family-office": {"name": "Family office", "tagline": "Read the family’s week on one page.", "finding": "Two forces pulling apart", "level": "amber"},
+    "market-entry": {"name": "Market entry", "tagline": "Read a new market before you open there.", "finding": "Demand strong now", "level": "green"},
+    "portfolio-concentration": {"name": "Portfolio concentration", "tagline": "Every account read as one book.", "finding": "5 of 9 in all three", "level": "amber"},
+    "strategy-desk": {"name": "Strategy desk", "tagline": "Today’s news matched to a company’s objectives.", "finding": "Germany: an opening", "level": "green"},
+    "franc-rose": {"name": "The franc rose", "tagline": "What a currency move did, in your own currency.", "finding": "About −1.3% in francs", "level": "red"},
+    "competitor-watch": {"name": "Competitor watch", "tagline": "Your rivals, read on the public record.", "finding": "A busy record", "level": "amber"},
+    "research-desk": {"name": "Your own research desk", "tagline": "One question, answered as a research desk.", "finding": "A policy shock", "level": "amber"},
+    "intelligence-terminal": {"name": "Intelligence terminal", "tagline": "Your own morning page, built from code.", "finding": "Market strain elevated", "level": "amber"}
+  },
+
+  "cover": {
+    "ask": "Check Telvaro AG before we sign.",
+    "answer": "On the record, not found on the sanctions lists read, and two things worth a look before signing.",
+    "source": "antevo-build · due-diligence · Antevo Companies, Guard and Trademark · 25 Nov 2026",
+    "clients": ["Claude", "ChatGPT", "Cursor", "VS Code", "Gemini CLI", "Kiro", "Terminal"]
+  }
+}

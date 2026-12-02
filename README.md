@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cover-plugins-dark.png">
-  <img alt="Antevo for Claude: eight plugins, 51 skills. You ask: check Telvaro AG before we sign. Antevo answers: on the record, not found on the sanctions lists read, and two things worth a look before signing." src="assets/cover-plugins-light.png" width="100%">
+  <img alt="Antevo for Claude: nine plugins, 64 skills. You ask: check Telvaro AG before we sign. Antevo answers: on the record, not found on the sanctions lists read, and two things worth a look before signing." src="assets/cover-plugins-light.png" width="100%">
 </picture>
 
 # Antevo for Claude: plugins, skills and builds
@@ -28,16 +28,16 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/engines-dark.png">
-  <img alt="Nine Antevo engines, five without an account: The 07:00 Brief, Executive Brief, Tremor Watch, Strategy Radar and Trademark screening are free; Companies and Research need any Antevo account; Wealth needs your account; Mandates is by arrangement. Each is a remote MCP server with its address." src="assets/engines-light.png" width="100%">
+  <img alt="Ten Antevo engines, six without an account: The 07:00 Brief, Executive Brief, Tremor Watch, Strategy Radar, Trademark screening and Guard’s payee checks are free; Companies and Research need any Antevo account; Wealth needs your account; Mandates is by arrangement. Each is a remote MCP server with its address." src="assets/engines-light.png" width="100%">
 </picture>
 
-The plugins connect seven of them directly; `antevo-build` connects eight at once: six of them, plus Antevo Guard for checking a payee (`https://api.antevo.ch/mcp/guard/mcp`) and Wealth for your own household. Every address also works on its own in any MCP client: [The connections](#the-connections).
+The plugins connect eight of them directly; `antevo-build` connects eight at once. Every address also works on its own in any MCP client: [The connections](#the-connections).
 
 ## Build on it
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/builds-dark.png">
-  <img alt="Thirteen builds, one prompt each: Startup launch, Due diligence, Supply chain, M&A intelligence, Real estate, Family office, Market entry, Portfolio concentration, Strategy desk, The franc rose, Competitor watch, Your own research desk and Intelligence terminal, each with one finding from its real run of 25 November 2026, and a last line for your own build." src="assets/builds-light.png" width="100%">
+  <img alt="Twenty-two builds, one prompt each: Startup launch, Fintech launch, Strategic planner, Invoice check, All your banks, Inside your funds, Risks in francs, A bank’s Monday, Your wealth terminal, What today means for you, Due diligence, Supply chain, M&A intelligence, Real estate, Family office, Market entry, Portfolio concentration, Strategy desk, The franc rose, Competitor watch, Your own research desk and Intelligence terminal, each with one finding from its own run, and a last line for your own build." src="assets/builds-light.png" width="100%">
 </picture>
 
 **We build the intelligence. You build what's next.** `antevo-build` connects eight engines in one install and adds builds on top of them. Each build is a recipe, an example from a real run and a skill:
@@ -112,7 +112,7 @@ Add the marketplace once, then install what you need:
 /plugin install antevo-trademark@antevo    # screening public; your watchlist needs a sign-in
 /plugin install antevo-research@antevo     # research desks — any Antevo account, OAuth on first use
 /plugin install antevo-guard@antevo        # payee check public; your payee book needs a sign-in
-/plugin install antevo-build@antevo        # thirteen builds on eight engines — five public, three sign in
+/plugin install antevo-build@antevo        # twenty-two builds on eight engines — five public, three sign in
 /plugin install antevo-wealth@antevo       # your household — OAuth on first use
 /plugin install antevo-mandates@antevo     # your firm — by arrangement, OAuth on first use
 ```
@@ -179,7 +179,7 @@ All seven are listed in the official [MCP Registry](https://registry.modelcontex
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/plugins-dark.png">
-  <img alt="Eight plugins, 51 skills: Executive 9, Tremor Watch 3, Strategy Radar 3, Trademark 4, Research 3, Builds 13, Wealth 13, Mandates 3." src="assets/plugins-light.png" width="100%">
+  <img alt="Nine plugins, 64 skills: Executive 9, Tremor Watch 3, Strategy Radar 3, Research 3, Builds 22, Trademark 4, Wealth 13, Guard 4, Mandates 3." src="assets/plugins-light.png" width="100%">
 </picture>
 
 | Skill | What it does |

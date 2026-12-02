@@ -2,6 +2,18 @@
 
 All notable changes to the Antevo plugins are documented here.
 
+## 2026-12-02 — Counts worked out from the repository
+
+- **`.github/scripts/counts.py`**: every count in the READMEs, the manifests and
+  the pictures (plugins, skills, builds, engines) is computed from the files.
+  The check runs in CI; a stale number, alt text or picture fails it. The fix is
+  one command: `python3 .github/scripts/counts.py --write`.
+- The README pictures are drawn from templates (`assets/src/pictures.json` holds
+  the words, never a number) in light and dark, and `assets/src/pictures.lock`
+  lets CI check them without drawing.
+- README today: nine plugins, 64 skills, twenty-two builds, ten engines (six
+  without an account).
+
 ## 2026-12-01 — Antevo Guard 0.1.0
 
 - **`antevo-guard`**, new plugin: check a company before you pay it. Two connections:
