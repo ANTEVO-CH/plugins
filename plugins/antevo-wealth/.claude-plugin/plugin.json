@@ -1,6 +1,6 @@
 {
   "name": "antevo-wealth",
-  "description": "Connect your Antevo Wealth account to Claude — portfolios, net worth, real assets, liabilities, markets, geopolitics and your daily brief, with confirmation on every change. Bundles the Antevo Wealth MCP connector and private-banker skills.",
+  "description": "Ask Claude about your own wealth: what you are worth all in, where everything you own is, what your family would need to find if something happened to you, what you own outside your banks, and what a change in rates or markets touches in your holdings. Antevo Wealth holds your records; Claude reads them and dates every answer. It never trades, moves money or deletes anything.",
   "version": "0.7.0",
   "author": {
     "name": "Antevo",
@@ -12,10 +12,11 @@
   "license": "UNLICENSED",
   "keywords": [
     "wealth",
-    "finance",
-    "private-banking",
+    "net-worth",
+    "estate",
     "family-office",
     "portfolio",
+    "succession",
     "mcp"
   ]
 }

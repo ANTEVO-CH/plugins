@@ -1,6 +1,14 @@
 # Antevo Wealth for Claude
 
-Ask Claude about your own wealth, held in your Antevo Wealth account: net worth across accounts, real assets and liabilities; positions, allocation and concentration; today's brief for your household; risk, drift and stress; credit, goals, your calendar and how ready your succession plan is. Tell Claude what you hold and it can record it for you, after you approve each change.
+Ask Claude about your own wealth, in your own words:
+
+- **"What am I worth, all in?"** Your net worth with its date and what sits behind it: accounts, real assets and what you owe.
+- **"Where is everything I own?"** Accounts, property, art, family structures and documents in one list, and what is not recorded yet.
+- **"If something happened to me, what would my family need to find?"** How ready your succession plan is, the first gaps, and who to involve.
+- **"What do I own outside my banks?"** Property, a company, art, a loan to a relative: what Antevo holds, then what you add by answering a few questions.
+- **"What does a change in rates or markets do to my holdings?"** What a move touches in your book, by country and sector, and the rates on what you owe.
+
+Antevo Wealth holds your records. Claude reads them, and can record what you tell it you hold, after you approve each change. Antevo never trades, moves money or deletes anything.
 
 Every answer is dated and names its source. This is information, not investment, tax or legal advice.
 
