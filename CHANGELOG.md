@@ -2,6 +2,10 @@
 
 All notable changes to the Antevo plugins are documented here.
 
+## 2026-12-13 — Wealth: the questions first
+
+- **`antevo-wealth`**: the plugin description, the marketplace line and the README now open with the questions people bring (what am I worth, where is everything, what would my family need to find, what is outside my banks, what a move touches). Words only; no skill, tool or count changed.
+
 ## 2026-12-02 — Counts worked out from the repository
 
 - **`.github/scripts/counts.py`**: every count in the READMEs, the manifests and
