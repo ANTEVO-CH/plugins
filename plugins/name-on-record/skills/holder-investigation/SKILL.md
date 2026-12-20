@@ -9,13 +9,13 @@ description: >-
   than the register shows before they talk to counsel. Nothing is spent without
   a yes, and credits are never bought in the conversation.
 compatibility: >-
-  Requires the Antevo Trademark connector (trademark.antevo.ch/mcp). The
+  Requires the Name on Record connector (nameonrecord.com/mcp/). The
   investigation and the credit tools need an Antevo sign-in, which the
   connector asks for when one of them is first used; holder_read needs none.
   If the user does not sign in, say the investigation needs it and stop.
 ---
 
-# Antevo — Holder investigation
+# Name on Record — Holder investigation
 
 The register says how a holder files. The investigation says who they are.
 

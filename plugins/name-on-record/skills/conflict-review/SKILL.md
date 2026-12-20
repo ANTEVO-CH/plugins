@@ -10,14 +10,14 @@ description: >-
   screening tools do not. Writes are limited to watching a name and clearing a
   hit, both reversible, and both confirmed with the user first.
 compatibility: >-
-  Requires the Antevo Trademark connector and an Antevo sign-in, which the
+  Requires the Name on Record connector and an Antevo sign-in, which the
   connector asks for when a personal tool is first used (a token from
   antevo.ch/trademark → Settings → Connect your AI assistant also works). If the
   personal tools still return "unauthenticated", say so and stop — do not fall
   back to public screening and present it as their watchlist.
 ---
 
-# Antevo — Conflict review
+# Name on Record — Conflict review
 
 The user's own desk: what is near their names, what is noise, what is closing.
 

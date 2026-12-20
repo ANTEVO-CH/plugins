@@ -109,7 +109,7 @@ Add the marketplace once, then install what you need:
 /plugin install antevo-executive@antevo    # public — nothing to sign in to
 /plugin install antevo-tremor-watch@antevo # public — nothing to sign in to
 /plugin install antevo-strategy-radar@antevo # public — your answers stay with Claude
-/plugin install antevo-trademark@antevo    # screening public; your watchlist needs a sign-in
+/plugin install name-on-record@antevo    # screening public; your watchlist needs a sign-in
 /plugin install antevo-research@antevo     # research desks — any Antevo account, OAuth on first use
 /plugin install antevo-guard@antevo        # payee check public; your payee book needs a sign-in
 /plugin install antevo-build@antevo        # twenty-two builds on eight engines — five public, three sign in
@@ -138,7 +138,7 @@ Source: [ANTEVO-CH/cli](https://github.com/ANTEVO-CH/cli).
 
 ## Quick Start
 
-No account needed for any of these once `antevo-executive`, `antevo-tremor-watch`, `antevo-strategy-radar` and `antevo-trademark` are installed:
+No account needed for any of these once `antevo-executive`, `antevo-tremor-watch`, `antevo-strategy-radar` and `name-on-record` are installed:
 
 ```text
 What happened in markets today, and what does the desk make of it?
@@ -229,11 +229,11 @@ All seven are listed in the official [MCP Registry](https://registry.modelcontex
 | `/antevo-build:competitor-watch` | Reads two to five rivals on the public record: what changed in each register, where and in which classes each files trademarks, what that may point to, and what to watch, never why a notice was filed or whether a company is for sale |
 | `/antevo-build:research-desk` | Answers one question as a research desk: splits it into parts, asks the Research desks that fit, sets Tremor Watch against the written answers, and writes one note with where the engines agree and differ and the dates that settle it |
 | `/antevo-build:intelligence-terminal` | Builds a custom terminal on the four free engines from code: the MCP handshake, the tools to call, the workspace.json format and scheduling, with a reference Python script (standard library only) in the skill |
-| **antevo-trademark** | *screening public* |
-| `/antevo-trademark:clearance-check` | What is on the registers near a name, and who holds it — never a clearance |
-| `/antevo-trademark:opposition-deadline` | How long there is to oppose in a given office, what starts the clock, and the provision |
-| `/antevo-trademark:conflict-review` | New filings near your watched names, ranked by consequence — with your sign-in |
-| `/antevo-trademark:holder-investigation` | Who is behind a holder: the register read first, then a cited web dossier that uses a credit, asked first |
+| **name-on-record** | *screening public* |
+| `/name-on-record:clearance-check` | What is on the registers near a name, and who holds it — never a clearance |
+| `/name-on-record:opposition-deadline` | How long there is to oppose in a given office, what starts the clock, and the provision |
+| `/name-on-record:conflict-review` | New filings near your watched names, ranked by consequence — with your sign-in |
+| `/name-on-record:holder-investigation` | Who is behind a holder: the register read first, then a cited web dossier that uses a credit, asked first |
 | **antevo-wealth** | *your account* |
 | `/antevo-wealth:record-holdings` | Records what you already hold, from a statement or a list, after you approve each plan |
 | `/antevo-wealth:advisor-meeting-prep` | Before you meet your banker: your book with that bank, what needs attention, the questions to ask |

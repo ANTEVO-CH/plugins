@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "name-on-record": {
+      "type": "http",
+      "url": "https://nameonrecord.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${NAMEONRECORD_API_KEY}"
+      }
+    }
+  }
+}

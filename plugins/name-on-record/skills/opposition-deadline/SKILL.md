@@ -10,11 +10,11 @@ description: >-
   trap that a minority of offices — Switzerland, Germany, Japan, Sweden — run
   opposition AFTER registration, not before. Read-only, no account needed.
 compatibility: >-
-  Requires the Antevo Trademark connector. If the tools are not available, tell
-  the user to add https://trademark.antevo.ch/mcp, then stop.
+  Requires the Name on Record connector. If the tools are not available, tell
+  the user to add https://nameonrecord.com/mcp/, then stop.
 ---
 
-# Antevo — Opposition window
+# Name on Record — Opposition window
 
 How long there is, what starts the clock, and the provision behind it.
 

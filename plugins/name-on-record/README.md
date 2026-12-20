@@ -1,4 +1,4 @@
-# Antevo Trademark for Claude
+# Name on Record for Claude
 
 Ask Claude whether a name is already on the registers before you launch it. Screen a brand name, or a whole shortlist with the companies and domains already registered under each name, across 50+ registers; find the Nice classes a business like yours files in; read who holds a mark and how they file; and check the opposition window in any of twenty offices, including the ones that run it after registration. With an Antevo sign-in, Claude also works through your own watchlist, conflicts and deadlines, and can investigate who is behind a holder.
 
@@ -6,11 +6,11 @@ Every answer is dated and names the registers it read. A screen is not a clearan
 
 ## What you need
 
-Nothing, for screening, class suggestions, holder reads and opposition windows. Your watchlist, conflicts, deadlines and holder investigations need an Antevo Trademark account: Claude asks you to sign in the first time one of those tools is used. Some reads depend on your plan; Claude says when one isn't included.
+Nothing, for screening, class suggestions, holder reads and opposition windows. Your watchlist, conflicts, deadlines and holder investigations need an Name on Record account: Claude asks you to sign in the first time one of those tools is used. Some reads depend on your plan; Claude says when one isn't included.
 
 ## What this plugin contains
 
-- **One remote connector**: `https://trademark.antevo.ch/mcp`, run by Antevo. Nothing runs on your computer: no local server, no hooks, no scripts.
+- **One remote connector**: `https://nameonrecord.com/mcp/`, run by Antevo. Nothing runs on your computer: no local server, no hooks, no scripts.
 - **Four skills** that teach Claude how to use the connector well:
 
 | Skill | What it does |

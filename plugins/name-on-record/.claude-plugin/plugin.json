@@ -1,0 +1,24 @@
+{
+  "name": "name-on-record",
+  "description": "Check a name across trademark, company and domain registers, and watch it. Name on Record screens a brand name or a whole shortlist, reads who holds a mark and how they file, and checks the opposition window in twenty offices. Needs a Name on Record key.",
+  "version": "0.6.0",
+  "author": {
+    "name": "Name on Record",
+    "url": "https://nameonrecord.com",
+    "email": "contact@antevo.ch"
+  },
+  "homepage": "https://nameonrecord.com/names/",
+  "repository": "https://github.com/ANTEVO-CH/plugins",
+  "license": "UNLICENSED",
+  "keywords": [
+    "brand-protection",
+    "clearance",
+    "company-register",
+    "domains",
+    "intellectual-property",
+    "mcp",
+    "opposition",
+    "trademark",
+    "watch"
+  ]
+}

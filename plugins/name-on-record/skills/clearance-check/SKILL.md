@@ -11,11 +11,11 @@ description: >-
   of public registers, not a legal opinion — it never clears a name for use.
   Read-only, no account needed.
 compatibility: >-
-  Requires the Antevo Trademark connector. If the tools are not available, tell
-  the user to add https://trademark.antevo.ch/mcp, then stop.
+  Requires the Name on Record connector. If the tools are not available, tell
+  the user to add https://nameonrecord.com/mcp/, then stop.
 ---
 
-# Antevo — Clearance check
+# Name on Record — Clearance check
 
 What is already on the registers near a name — trademarks, and for a shortlist the
 companies and domains registered under it — and who is behind it.
