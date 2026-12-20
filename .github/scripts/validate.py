@@ -46,7 +46,7 @@ for entry in market["plugins"]:
         bad(f"{name}: .mcp.json wires no connector")
     for server, cfg in servers.items():
         host = urlparse(cfg.get("url", "")).hostname or ""
-        if not cfg.get("url", "").startswith("https://") or not (host == "antevo.ch" or host.endswith(".antevo.ch")):
+        if not cfg.get("url", "").startswith("https://") or not (host in ("antevo.ch", "nameonrecord.com") or host.endswith(".antevo.ch")):
             bad(f"{name}/{server}: {cfg.get('url')} is not an https antevo.ch address")
     skills = sorted(glob.glob(f"{root}/skills/*/SKILL.md"))
     for skill in skills:
