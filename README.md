@@ -28,7 +28,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/engines-dark.png">
-  <img alt="Ten Antevo engines, six without an account: The 07:00 Brief, Executive Brief, Tremor Watch, Strategy Radar, Trademark screening and Guard’s payee checks are free; Companies and Research need any Antevo account; Wealth needs your account; Mandates is by arrangement. Each is a remote MCP server with its address." src="assets/engines-light.png" width="100%">
+  <img alt="Ten Antevo engines, five without an account: The 07:00 Brief, Executive Brief, Tremor Watch, Strategy Radar and Guard’s payee checks are free; Name on Record, Companies and Research need any Antevo account; Wealth needs your account; Mandates is by arrangement. Each is a remote MCP server with its address." src="assets/engines-light.png" width="100%">
 </picture>
 
 The plugins connect eight of them directly; `antevo-build` connects eight at once. Every address also works on its own in any MCP client: [The connections](#the-connections).
@@ -112,7 +112,7 @@ Add the marketplace once, then install what you need:
 /plugin install name-on-record@antevo    # screening public; your watchlist needs a sign-in
 /plugin install antevo-research@antevo     # research desks — any Antevo account, OAuth on first use
 /plugin install antevo-guard@antevo        # payee check public; your payee book needs a sign-in
-/plugin install antevo-build@antevo        # twenty-two builds on eight engines — five public, three sign in
+/plugin install antevo-build@antevo        # twenty-two builds on eight engines — four public, four sign in
 /plugin install antevo-wealth@antevo       # your household — OAuth on first use
 /plugin install antevo-mandates@antevo     # your firm — by arrangement, OAuth on first use
 ```
@@ -179,7 +179,7 @@ All seven are listed in the official [MCP Registry](https://registry.modelcontex
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/plugins-dark.png">
-  <img alt="Nine plugins, 64 skills: Executive 9, Tremor Watch 3, Strategy Radar 3, Research 3, Builds 22, Trademark 4, Wealth 13, Guard 4, Mandates 3." src="assets/plugins-light.png" width="100%">
+  <img alt="Nine plugins, 64 skills: Executive 9, Tremor Watch 3, Strategy Radar 3, Research 3, Builds 22, Name On Record 4, Wealth 13, Guard 4, Mandates 3." src="assets/plugins-light.png" width="100%">
 </picture>
 
 | Skill | What it does |
@@ -206,7 +206,7 @@ All seven are listed in the official [MCP Registry](https://registry.modelcontex
 | `/antevo-research:ask-a-desk` | One question to the desk that covers it, with the answer's dates and how recent its reading is |
 | `/antevo-research:joined-up-view` | A question across two or three desks, or the strategy desk, side by side: where they agree and where they differ |
 | `/antevo-research:company-read` | A listed company across the equities, results and, on request, technical desks — never a rating or advice |
-| **antevo-build** | *five engines public; Companies, Research and Wealth sign in* |
+| **antevo-build** | *four engines public; Name on Record, Companies, Research and Wealth sign in* |
 | `/antevo-build:startup-launch` | Tries your names until one is clear, the steps to register it with official links, then the market, costs, competition and funding risk — each with a "so what" — and a 90-day plan |
 | `/antevo-build:fintech-launch` | Plans a fintech end to end: the name, the field, the licence route and the rules in the next market, rates, the franc and the funding window, then a twelve-month plan in stages with gates, risks with their triggers, what to measure and the first four weeks with official links |
 | `/antevo-build:strategic-planner` | Writes a company's plan for the year: three scenarios with signposts, a risk register from the radar's last sixty days, how unsettled markets are, supply chains, the year in stages with gates, an early-warning dashboard and the decisions to keep open |

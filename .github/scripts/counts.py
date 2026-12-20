@@ -97,7 +97,7 @@ def facts() -> dict:
 
     # Plugins in the order the README's skills table lists them; the rest after.
     readme = read("README.md")
-    order = re.findall(r"^\| \*\*(antevo-[a-z0-9-]+)\*\* \|", readme, re.M)
+    order = re.findall(r"^\| \*\*([a-z][a-z0-9-]+)\*\* \|", readme, re.M)
     plugins = [n for n in order if n in skills] + [n for n in names if n not in order]
     for n in names:
         if n not in order:
